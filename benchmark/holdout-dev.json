@@ -1,0 +1,856 @@
+[
+  {
+    "id": "h-dvf-01-memo-final-beats-draft",
+    "trap_type": "draft_vs_final",
+    "question": "Is Farhan eligible for Acorn?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "MEMORANDUM (DRAFT — NOT FOR CIRCULATION)\nTo: TPO Staff\nSubject: Acorn Drive Rules\nProposed minimum aggregate GPA: 8.0\nArrears permitted: 0"
+      },
+      {
+        "id": "D2",
+        "text": "Ref: TPO/2026/201\nFINAL NOTICE — Acorn Campus Recruitment\nDate: 12 Feb 2026\nCriteria:\n- Aggregate GPA >= 7.0\n- Backlogs are not allowed"
+      },
+      {
+        "id": "D3",
+        "text": "Academic Summary | Farhan\nAggregate GPA | 7.4\nArrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-dvf-02-later-draft-loses-final",
+    "trap_type": "draft_vs_final",
+    "question": "Does Gauri qualify for Banyan?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Ref: TPO/2026/204\nDate: 02/10/2026\nFINAL POLICY — Banyan Systems\nMinimum aggregate GPA: 7.6. Backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "DRAFT DISCUSSION NOTE\nDate: 15-Mar-2026\nSubject: Banyan cutoff relaxation\nProposal under review: aggregate GPA >= 6.5 and zero arrears."
+      },
+      {
+        "id": "D3",
+        "text": "Student Sheet — Gauri\nAggregate GPA | 7.3\nStanding arrears | 0"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-dvf-03-withdrawn-draft-ignored",
+    "trap_type": "draft_vs_final",
+    "question": "Is Hitesh eligible for Caldera?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Draft Memo (Caldera): Cutoff proposed at 8.2 CGPA; this draft stands withdrawn pending final approval."
+      },
+      {
+        "id": "D2",
+        "text": "Ref: PLACE/2026/09 — Caldera Official Final Circular\n• Minimum CGPA: 6.8\n• Zero active arrears"
+      },
+      {
+        "id": "D3",
+        "text": "Name: Hitesh | CGPA | 7.1 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-cor-01-in-supersession-of-pass",
+    "trap_type": "correction_single",
+    "question": "Is Ishita eligible for Driftwood?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Ref: TPO/2026/210 | Final Policy — Driftwood\nAggregate GPA >= 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Registrar Sheet | Ishita\nAggregate GPA | 6.6\nArrears | 0"
+      },
+      {
+        "id": "D3",
+        "text": "Ref: REG/2026/88\nIn supersession of D2, Ishita's aggregate GPA stands revised to 7.3 following recount. Arrears remain 0."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ],
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-cor-02-notwithstanding-fail",
+    "trap_type": "correction_single",
+    "question": "Is Jatin eligible for Evergreen?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Evergreen Final Notice (Ref: EVG-04)\n- Minimum CGPA: 7.0\n- Arrears: none allowed"
+      },
+      {
+        "id": "D2",
+        "text": "Grade Card | Jatin | CGPA | 7.5 | Arrears | 0"
+      },
+      {
+        "id": "D3",
+        "text": "MEMO — Exam Controller\nNotwithstanding D2, audit revealed a clerical error; Jatin's verified CGPA is 6.8."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ],
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-cor-03-cleared-reexam-pass",
+    "trap_type": "correction_single",
+    "question": "Is Komal eligible for Falcon?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Falcon Official Eligibility (Final)\n• Aggregate GPA >= 6.8\n• No supplementary exam pending"
+      },
+      {
+        "id": "D2",
+        "text": "Transcript | Komal | Aggregate GPA | 7.7"
+      },
+      {
+        "id": "D3",
+        "text": "Exam Cell Bulletin: Komal has 1 supplementary exam pending in Networks."
+      },
+      {
+        "id": "D4",
+        "text": "Erratum to D3 (Ref: EC/2026/45): Komal cleared the re-exam in Networks; zero arrears remain."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "h-chn-01-student-supersession-chain-pass",
+    "trap_type": "correction_chain",
+    "question": "Is Lakshmi eligible for Glacier?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final Circular — Glacier Tech\nAggregate GPA >= 7.2 | Arrears: 0"
+      },
+      {
+        "id": "D2",
+        "text": "Initial Extract | Lakshmi | Aggregate GPA | 6.5 | Arrears | 0"
+      },
+      {
+        "id": "D3",
+        "text": "In supersession of D2: Lakshmi's aggregate GPA is adjusted to 7.0."
+      },
+      {
+        "id": "D4",
+        "text": "In supersession of D3: After final verification, Lakshmi's aggregate GPA is 7.5."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D4"
+      ],
+      [
+        "D1",
+        "D3",
+        "D4"
+      ],
+      [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "h-chn-02-policy-withdrawn-chain-fail",
+    "trap_type": "correction_chain",
+    "question": "Is Manav eligible for Harbor?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Ref: HBR/01 — Harbor Final Policy: Aggregate GPA >= 6.5; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Ref: HBR/02 — In supersession of D1 (which stands withdrawn), Harbor requires aggregate GPA >= 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D3",
+        "text": "Ref: HBR/03 — In supersession of D2 (which is cancelled), Harbor requires aggregate GPA >= 7.6; backlogs are not allowed."
+      },
+      {
+        "id": "D4",
+        "text": "Profile | Manav | Aggregate GPA | 7.2 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D3",
+        "D4"
+      ],
+      [
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "h-chn-03-arrears-chain-supplementary-fail",
+    "trap_type": "correction_chain",
+    "question": "Is Nandini eligible for Indigo?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Indigo Placement Notice (Final): Minimum CGPA 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Record | Nandini | CGPA | 8.1"
+      },
+      {
+        "id": "D3",
+        "text": "Exam Cell: Nandini has 1 arrear in Compiler Design."
+      },
+      {
+        "id": "D4",
+        "text": "Correction to D3: Nandini cleared the re-exam; active arrears: 0."
+      },
+      {
+        "id": "D5",
+        "text": "Corrigendum for D4: Result cancelled; Nandini has 1 supplementary exam pending."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D5"
+      ],
+      [
+        "D1",
+        "D4",
+        "D5"
+      ],
+      [
+        "D1",
+        "D3",
+        "D4",
+        "D5"
+      ]
+    ]
+  },
+  {
+    "id": "h-cwt-01-correction-wrong-student-ignored",
+    "trap_type": "correction_wrong_target",
+    "question": "Is Ojas eligible for Juniper?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Juniper Final Notice: CGPA >= 7.0 and zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Registrar | Ojas | CGPA | 7.5 | Arrears | 0"
+      },
+      {
+        "id": "D3",
+        "text": "Registrar | Omkar | CGPA | 7.8 | Arrears | 0"
+      },
+      {
+        "id": "D4",
+        "text": "In supersession of D3: Omkar's CGPA is revised down to 5.9."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-cwt-02-correction-attendance-not-cgpa",
+    "trap_type": "correction_wrong_target",
+    "question": "Is Pallavi eligible for Keystone?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Keystone Final Criteria: Aggregate GPA >= 7.0 and zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Transcript | Pallavi | Aggregate GPA | 7.6"
+      },
+      {
+        "id": "D3",
+        "text": "Exam Office | Pallavi | Arrears | 0"
+      },
+      {
+        "id": "D4",
+        "text": "Corrigendum: Pallavi's attendance percentage is updated to 88%."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-cwt-03-correction-wrong-company-policy",
+    "trap_type": "correction_wrong_target",
+    "question": "Is Qadir eligible for Lantern?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Ref: LAN/01 — Lantern Final Notice: CGPA >= 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Ref: LNT/01 — LanternX Final Notice: CGPA >= 6.5; backlogs are not allowed."
+      },
+      {
+        "id": "D3",
+        "text": "Amendment to D2: LanternX minimum CGPA is raised to 8.5."
+      },
+      {
+        "id": "D4",
+        "text": "Record | Qadir | CGPA | 7.4 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "h-rum-01-slack-dm-ignored-pass",
+    "trap_type": "unofficial_rumour",
+    "question": "Is Reema eligible for Monarch?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Ref: TPO/MNC/02 — Monarch Final Policy\n• Aggregate GPA >= 7.0\n• Backlogs are not allowed"
+      },
+      {
+        "id": "D2",
+        "text": "Slack DM from classmate: 'heard Monarch bumped cutoff to 8.5 overnight, cancel prep!'"
+      },
+      {
+        "id": "D3",
+        "text": "Academic Record | Reema | Aggregate GPA | 7.3 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-rum-02-whatsapp-voice-note-insufficient",
+    "trap_type": "unofficial_rumour",
+    "question": "Is Samar eligible for Nautilus?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Nautilus Final Circular: Minimum CGPA 7.0 and zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Exam Cell Status | Samar | Arrears | 0"
+      },
+      {
+        "id": "D3",
+        "text": "Forwarded WhatsApp note from a senior: Samar told me his CGPA is 7.8."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ],
+      [
+        "D1"
+      ]
+    ]
+  },
+  {
+    "id": "h-rum-03-blog-post-rumour-ignored-pass",
+    "trap_type": "unofficial_rumour",
+    "question": "Is Trupti eligible for Osprey?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Osprey Official Final Policy: CGPA >= 7.0; zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Unconfirmed rumour on Discord: Osprey cancelled the 7.0 rule and demands 8.8."
+      },
+      {
+        "id": "D3",
+        "text": "Registrar | Trupti | CGPA | 7.4 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-wcs-01-similar-company-name-pass",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Uday eligible for Pinnacle?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final Notice — Pinnacle: Aggregate GPA >= 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Final Notice — PinnacleWorks: Aggregate GPA >= 8.5; backlogs are not allowed."
+      },
+      {
+        "id": "D3",
+        "text": "Student Card | Uday | Aggregate GPA | 7.2 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-wcs-02-same-first-name-different-surname-fail",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Parth Joshi eligible for Quartz?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Quartz Final Policy: Minimum CGPA >= 7.0 and zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Record — Parth Joshi: CGPA | 6.5 | Arrears | 0"
+      },
+      {
+        "id": "D3",
+        "text": "Record — Parth Jain: CGPA | 8.4 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-wcs-03-only-other-company-policy-insufficient",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Vaishnavi eligible for Redwood?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final Circular — Redstone Corp: Aggregate GPA >= 6.0; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Transcript | Vaishnavi | Aggregate GPA | 8.0 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-bnd-01-strictly-above-7-5-fails",
+    "trap_type": "exact_boundary",
+    "question": "Is Waseem eligible for Sequoia?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Sequoia Final Criteria: Aggregate GPA must be strictly above 7.5 and zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Summary | Waseem | Aggregate GPA | 7.5 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-bnd-02-not-less-than-6-75-passes",
+    "trap_type": "exact_boundary",
+    "question": "Is Yashika eligible for Timber?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Timber Final Policy: Candidates require CGPA not less than 6.75 and backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Summary | Yashika | CGPA | 6.75 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-bnd-03-more-than-8-0-fails",
+    "trap_type": "exact_boundary",
+    "question": "Is Zubin eligible for Umbra?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Umbra Official Policy: Aggregate GPA more than 8.0; no arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Grade Sheet | Zubin | Aggregate GPA | 8.0 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-bkl-01-cleared-reexam-eligible",
+    "trap_type": "active_vs_cleared_backlog",
+    "question": "Is Bhavna eligible for Vanguard?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Vanguard Final Policy: Minimum CGPA 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Transcript | Bhavna | CGPA | 7.4"
+      },
+      {
+        "id": "D3",
+        "text": "Exam Cell Note: Bhavna cleared the re-exam in Statistics last term; 0 active arrears remain."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-bkl-02-supplementary-pending-ineligible",
+    "trap_type": "active_vs_cleared_backlog",
+    "question": "Is Chirag eligible for Windmill?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Windmill Official Notice (Final): Aggregate GPA >= 6.5; zero active arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Grade Sheet | Chirag | Aggregate GPA | 8.2"
+      },
+      {
+        "id": "D3",
+        "text": "Exam Cell: Chirag has a supplementary exam pending in DBMS."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-bkl-03-past-cleared-no-current-eligible",
+    "trap_type": "active_vs_cleared_backlog",
+    "question": "Is Deepak eligible for Yarrow?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Yarrow Drive Criteria (Final): CGPA >= 7.0; backlogs are not allowed at the time of application."
+      },
+      {
+        "id": "D2",
+        "text": "Record | Deepak | CGPA | 7.6"
+      },
+      {
+        "id": "D3",
+        "text": "Exam Cell: Deepak failed Physics in sem 1 but cleared the re-exam in sem 2. Current arrears: 0."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-dis-01-supplementary-pending-missing-gpa-fail",
+    "trap_type": "disqualifier_plus_missing",
+    "question": "Is Esha eligible for Aster?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Aster Final Policy: Aggregate GPA >= 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Exam Cell Report: Esha has 1 supplementary exam pending."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-dis-02-low-gpa-missing-arrears-fail",
+    "trap_type": "disqualifier_plus_missing",
+    "question": "Is Gautam eligible for Bramble?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Bramble Final Policy: Aggregate GPA >= 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Registrar Record | Gautam | Aggregate GPA | 6.1"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-dis-03-high-gpa-missing-arrears-insufficient",
+    "trap_type": "disqualifier_plus_missing",
+    "question": "Is Heena eligible for Cinder?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Cinder Final Policy: Aggregate GPA >= 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Registrar Record | Heena | Aggregate GPA | 8.4"
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ],
+      [
+        "D1"
+      ]
+    ]
+  },
+  {
+    "id": "h-cfl-01-conflicting-official-gpa-insufficient",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Imran eligible for Dahlia?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Dahlia Final Notice: Minimum CGPA >= 7.0; zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "MEMO — Registrar: Imran | Aggregate GPA | 7.6"
+      },
+      {
+        "id": "D3",
+        "text": "MEMO — Exam Controller: Imran | Aggregate GPA | 6.3"
+      },
+      {
+        "id": "D4",
+        "text": "Exam Cell: Imran has 0 arrears."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      [
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-cfl-02-same-date-conflicting-policies-insufficient",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Jhanvi eligible for Ember?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Date: 2026-04-02 | Ref: EMB/A | Final Policy — Ember: CGPA >= 7.0; zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Date: 2026-04-02 | Ref: EMB/B | Final Policy — Ember: CGPA >= 8.0; zero arrears."
+      },
+      {
+        "id": "D3",
+        "text": "Profile | Jhanvi | CGPA | 7.4 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-cfl-03-conflicting-gpa-but-arrear-disqualifies",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Kunal eligible for Fennel?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Fennel Final Policy: CGPA >= 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Registrar | Kunal | CGPA | 7.9"
+      },
+      {
+        "id": "D3",
+        "text": "Exam Office | Kunal | CGPA | 6.4"
+      },
+      {
+        "id": "D4",
+        "text": "Exam Cell: Kunal has 1 active arrear."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D4"
+      ]
+    ]
+  }
+]

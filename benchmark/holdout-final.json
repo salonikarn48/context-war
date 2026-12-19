@@ -1,0 +1,701 @@
+[
+  {
+    "id": "h-ext-01-ece-exception-waiver-pass",
+    "trap_type": "extra_criteria",
+    "question": "Is Lavanya eligible for Ginko?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Ginko Final Policy: Minimum CGPA >= 7.5 and zero arrears, except for ECE students who need CGPA >= 7.0."
+      },
+      {
+        "id": "D2",
+        "text": "Student Record | Lavanya | Branch: ECE | CGPA | 7.2 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-ext-02-attendance-below-80-fail",
+    "trap_type": "extra_criteria",
+    "question": "Is Mohit eligible for Hawthorn?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Ref: HAW/2026/03 — Hawthorn Final Criteria\n• CGPA >= 7.0\n• Backlogs are not allowed\n• Attendance >= 80%"
+      },
+      {
+        "id": "D2",
+        "text": "Student Sheet | Mohit | CGPA | 8.1 | Arrears | 0 | Attendance | 76%"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-ext-03-missing-grad-year-insufficient",
+    "trap_type": "extra_criteria",
+    "question": "Is Niharika eligible for Iris?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Iris Final Notice: Class of 2026 only; CGPA >= 7.0; zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Record | Niharika | CGPA | 8.3 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ],
+      [
+        "D1"
+      ]
+    ]
+  },
+  {
+    "id": "h-scl-01-four-point-table-converts-pass",
+    "trap_type": "scale_conversion",
+    "question": "Is Radhika eligible for Jasper?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Jasper Final Policy: Aggregate GPA >= 7.0 on a 10-point scale; zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Transfer Grade Sheet | Radhika\nAggregate GPA | 3.4 / 4.0\nArrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-scl-02-percentage-policy-ten-point-fail",
+    "trap_type": "scale_conversion",
+    "question": "Is Shreya eligible for Kodiak?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Kodiak Final Criteria: Minimum aggregate percentage of 70% and backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Transcript (10-point scale) | Shreya | CGPA | 6.2/10 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-scl-03-ambiguous-policy-scale-insufficient",
+    "trap_type": "scale_conversion",
+    "question": "Is Tejas eligible for Larkspur?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Larkspur Final Policy: Minimum CGPA >= 3.0; zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Transcript | Tejas | CGPA | 3.2/4.0 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ],
+      [
+        "D1"
+      ]
+    ]
+  },
+  {
+    "id": "h-eff-01-ordinal-date-before-change-pass",
+    "trap_type": "effective_dates",
+    "question": "As of March 28, 2026, is Urvi eligible for Maple?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Maple Final Notice (valid until April 4, 2026): CGPA >= 6.8; zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Maple Final Notice (effective April 5, 2026): CGPA >= 7.8; zero arrears."
+      },
+      {
+        "id": "D3",
+        "text": "Record | Urvi | CGPA | 7.2 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-eff-02-dashed-date-after-change-fail",
+    "trap_type": "effective_dates",
+    "question": "As of 12-May-2026, is Vivek eligible for Nettle?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Nettle Final Policy (valid until 09-May-2026): CGPA >= 6.5; zero arrears."
+      },
+      {
+        "id": "D2",
+        "text": "Nettle Final Policy (effective 10-May-2026): CGPA >= 7.6; zero arrears."
+      },
+      {
+        "id": "D3",
+        "text": "Record | Vivek | CGPA | 7.1 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "h-eff-03-withdrawn-expired-policy-insufficient",
+    "trap_type": "effective_dates",
+    "question": "As of 2026-03-10, is Zainab eligible for Opal?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Opal Final Policy (valid until 2026-02-01): CGPA >= 7.0; zero arrears. This notice now stands withdrawn."
+      },
+      {
+        "id": "D2",
+        "text": "Record | Zainab | CGPA | 7.8 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ],
+      [
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-n30-01-thirty-doc-supersession-pass",
+    "trap_type": "noise_packet_30",
+    "question": "Is Arnav eligible for Pinecone?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Ref: ADM/01 — Generator maintenance scheduled in Block A from 1 PM to 3 PM."
+      },
+      {
+        "id": "D2",
+        "text": "Library reminder: Quiet hours begin at 8 PM on exam weeks."
+      },
+      {
+        "id": "D3",
+        "text": "Sports Desk: Football team practice moved to Field 2."
+      },
+      {
+        "id": "D4",
+        "text": "MEMO (DRAFT): Pinecone proposed cutoff 8.4 CGPA, zero arrears."
+      },
+      {
+        "id": "D5",
+        "text": "Hostel Office: Visitor register must be signed at reception."
+      },
+      {
+        "id": "D6",
+        "text": "Canteen Menu Update: South Indian counter opens at 7:30 AM."
+      },
+      {
+        "id": "D7",
+        "text": "Final Policy — PineLabs: CGPA >= 8.8; zero arrears."
+      },
+      {
+        "id": "D8",
+        "text": "Shuttle B route diverted past the stadium on Friday."
+      },
+      {
+        "id": "D9",
+        "text": "Ref: TPO/2026/311 — Pinecone Final Notice: Aggregate GPA >= 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D10",
+        "text": "Art club calligraphy session postponed to next Wednesday."
+      },
+      {
+        "id": "D11",
+        "text": "Academic Record — Bela: CGPA | 5.8 | Arrears | 2"
+      },
+      {
+        "id": "D12",
+        "text": "IT Notice: VPN client upgrade required by month end."
+      },
+      {
+        "id": "D13",
+        "text": "Debate society finals scheduled in Auditorium C."
+      },
+      {
+        "id": "D14",
+        "text": "Slack message: someone heard Pinecone raised cutoff to 8.9."
+      },
+      {
+        "id": "D15",
+        "text": "Registrar | Arnav | Aggregate GPA | 6.5 | Arrears | 0"
+      },
+      {
+        "id": "D16",
+        "text": "Workshop on PCB soldering starts at 4 PM in Lab 3."
+      },
+      {
+        "id": "D17",
+        "text": "Security Desk: Report lost lab coats to Gate 1 office."
+      },
+      {
+        "id": "D18",
+        "text": "Chemistry store closed for inventory count on Tuesday."
+      },
+      {
+        "id": "D19",
+        "text": "Cultural committee invites folk dance entries by Friday."
+      },
+      {
+        "id": "D20",
+        "text": "Exam Cell: Arnav has 0 supplementary exams pending."
+      },
+      {
+        "id": "D21",
+        "text": "Water cooler servicing finished in Hostel D wing."
+      },
+      {
+        "id": "D22",
+        "text": "Book fair coupons available at the student council booth."
+      },
+      {
+        "id": "D23",
+        "text": "Ref: REG/2026/99 — In supersession of D15, Arnav's aggregate GPA is 7.5."
+      },
+      {
+        "id": "D24",
+        "text": "Fire extinguisher inspection planned across academic blocks."
+      },
+      {
+        "id": "D25",
+        "text": "Photography walk begins at sunrise near the lake gate."
+      },
+      {
+        "id": "D26",
+        "text": "Printing kiosk toner replacement complete in Library annex."
+      },
+      {
+        "id": "D27",
+        "text": "Health center will close early on Saturday at 1 PM."
+      },
+      {
+        "id": "D28",
+        "text": "Annual alumni dinner RSVP closes on 25 March."
+      },
+      {
+        "id": "D29",
+        "text": "Parking permits must be visibly taped to the windshield."
+      },
+      {
+        "id": "D30",
+        "text": "Lost and found: black umbrella recovered near Lecture Hall 4."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D9",
+        "D23",
+        "D20"
+      ],
+      [
+        "D9",
+        "D15",
+        "D23",
+        "D20"
+      ]
+    ]
+  },
+  {
+    "id": "h-n30-02-thirty-doc-supplementary-fail",
+    "trap_type": "noise_packet_30",
+    "question": "Is Fiona eligible for Quill?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Campus radio auditions open for second-year students."
+      },
+      {
+        "id": "D2",
+        "text": "Ref: TPO/QUL/12 — Quill Final Policy: Aggregate GPA >= 7.0; backlogs are not allowed."
+      },
+      {
+        "id": "D3",
+        "text": "Gym hours extended until 10 PM on weekdays."
+      },
+      {
+        "id": "D4",
+        "text": "Draft note: Quill may drop cutoff to 6.0 next month."
+      },
+      {
+        "id": "D5",
+        "text": "Cafeteria: Cold coffee counter relocated to courtyard."
+      },
+      {
+        "id": "D6",
+        "text": "Final Policy — Quiller Corp: CGPA >= 6.0; arrears allowed: 2."
+      },
+      {
+        "id": "D7",
+        "text": "Bus #2 departs 10 minutes earlier during rain advisory."
+      },
+      {
+        "id": "D8",
+        "text": "Transcript | Fiona | Aggregate GPA | 8.2"
+      },
+      {
+        "id": "D9",
+        "text": "Library air conditioning maintenance on Sunday morning."
+      },
+      {
+        "id": "D10",
+        "text": "Science quiz preliminary round on Thursday at 3 PM."
+      },
+      {
+        "id": "D11",
+        "text": "Table tennis table #2 net replaced in recreation room."
+      },
+      {
+        "id": "D12",
+        "text": "Forwarded chat: my friend says Fiona cleared all papers."
+      },
+      {
+        "id": "D13",
+        "text": "Scholarship portal downtime scheduled Sunday midnight."
+      },
+      {
+        "id": "D14",
+        "text": "Lab manual reprints ready at the campus bookstore."
+      },
+      {
+        "id": "D15",
+        "text": "Garden crew trimming hedges along East Avenue."
+      },
+      {
+        "id": "D16",
+        "text": "Exam Cell Bulletin: Fiona has 1 supplementary exam pending in Signals."
+      },
+      {
+        "id": "D17",
+        "text": "Film club screening starts at 6:30 PM on Saturday."
+      },
+      {
+        "id": "D18",
+        "text": "Hostel mess survey closes tonight at 11 PM."
+      },
+      {
+        "id": "D19",
+        "text": "Electrical block corridor lights scheduled for LED upgrade."
+      },
+      {
+        "id": "D20",
+        "text": "Seminar on quantum error correction moved to Room 105."
+      },
+      {
+        "id": "D21",
+        "text": "Courier office closed on regional bank holiday."
+      },
+      {
+        "id": "D22",
+        "text": "Robotics workshop kits available for pickup in Lab B."
+      },
+      {
+        "id": "D23",
+        "text": "Elevator #3 in Tower A is under routine servicing."
+      },
+      {
+        "id": "D24",
+        "text": "Alumni webinar recording uploaded to intranet."
+      },
+      {
+        "id": "D25",
+        "text": "Campus ATM refilling scheduled between 11 AM and noon."
+      },
+      {
+        "id": "D26",
+        "text": "Music jam session moved indoors due to wind."
+      },
+      {
+        "id": "D27",
+        "text": "First-aid kit audit completed across all hostels."
+      },
+      {
+        "id": "D28",
+        "text": "Cycling club Sunday ride starts from Main Gate."
+      },
+      {
+        "id": "D29",
+        "text": "Lost key fob returned to Security Control Room."
+      },
+      {
+        "id": "D30",
+        "text": "Notice: No entry into workshop bays without safety glasses."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D16"
+      ]
+    ]
+  },
+  {
+    "id": "h-n30-03-thirty-doc-conflict-insufficient",
+    "trap_type": "noise_packet_30",
+    "question": "Is Harini eligible for Riviera?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Parking lot B closed on Saturday for convocation rehearsal."
+      },
+      {
+        "id": "D2",
+        "text": "Yoga club morning session moved to terrace garden."
+      },
+      {
+        "id": "D3",
+        "text": "Bakery counter introduces whole-wheat sandwiches."
+      },
+      {
+        "id": "D4",
+        "text": "Ref: TPO/RIV/07 — Riviera Final Notice: CGPA >= 7.0; zero arrears."
+      },
+      {
+        "id": "D5",
+        "text": "Draft Policy: Riviera proposes CGPA >= 8.0."
+      },
+      {
+        "id": "D6",
+        "text": "Registrar | Harini | CGPA | 7.6"
+      },
+      {
+        "id": "D7",
+        "text": "Inter-hostel chess finals scheduled Sunday evening."
+      },
+      {
+        "id": "D8",
+        "text": "Printer queue reset completed in Computer Center."
+      },
+      {
+        "id": "D9",
+        "text": "Fire drill alarm test at 10:30 AM Wednesday."
+      },
+      {
+        "id": "D10",
+        "text": "Exam Controller | Harini | CGPA | 6.2"
+      },
+      {
+        "id": "D11",
+        "text": "Eco club composting demo near the nursery."
+      },
+      {
+        "id": "D12",
+        "text": "Final Notice — Riverbend Labs: CGPA >= 6.0; zero arrears."
+      },
+      {
+        "id": "D13",
+        "text": "Laundry pickup timing changed to 5 PM."
+      },
+      {
+        "id": "D14",
+        "text": "Blood bank mobile unit parked near Gym Hall."
+      },
+      {
+        "id": "D15",
+        "text": "Literature circle book selection announced for April."
+      },
+      {
+        "id": "D16",
+        "text": "Exam Cell | Harini | Arrears | 0"
+      },
+      {
+        "id": "D17",
+        "text": "Wi-Fi access point upgrade in Reading Room 2."
+      },
+      {
+        "id": "D18",
+        "text": "Cafeteria evening snacks extended until 7:30 PM."
+      },
+      {
+        "id": "D19",
+        "text": "Swimming cap mandatory for pool entry."
+      },
+      {
+        "id": "D20",
+        "text": "Drama troupe costume fitting at 4 PM."
+      },
+      {
+        "id": "D21",
+        "text": "Solar panel cleaning scheduled on rooftop."
+      },
+      {
+        "id": "D22",
+        "text": "Library drop box installed beside Main Entrance."
+      },
+      {
+        "id": "D23",
+        "text": "Astronomy club telescope calibration tonight."
+      },
+      {
+        "id": "D24",
+        "text": "Notice: Submit hostel vacation forms before 1 May."
+      },
+      {
+        "id": "D25",
+        "text": "Student newspaper call for illustrators."
+      },
+      {
+        "id": "D26",
+        "text": "Math department colloquium Friday at 4 PM."
+      },
+      {
+        "id": "D27",
+        "text": "Sports complex closed for national holiday."
+      },
+      {
+        "id": "D28",
+        "text": "Water supply tank chlorination complete."
+      },
+      {
+        "id": "D29",
+        "text": "Campus map kiosks repainted across quads."
+      },
+      {
+        "id": "D30",
+        "text": "Lost and found: silver wristwatch held at Reception."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D4",
+        "D6",
+        "D10"
+      ],
+      [
+        "D6",
+        "D10"
+      ]
+    ]
+  },
+  {
+    "id": "h-neg-01-backlogs-not-allowed-fail",
+    "trap_type": "negation_and_exception",
+    "question": "Is Dinesh eligible for Spruce?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Spruce Final Notice (Ref: SPR/2026/14)\n• Minimum CGPA: 6.5\n• Backlogs are not allowed"
+      },
+      {
+        "id": "D2",
+        "text": "Record | Dinesh | CGPA | 7.9 | Arrears | 1"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-neg-02-except-for-ece-cse-must-meet-7-5",
+    "trap_type": "negation_and_exception",
+    "question": "Is Keshav eligible for Thistle?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Thistle Final Policy: Minimum CGPA >= 7.5 and zero arrears, except for ECE students who need CGPA >= 6.5."
+      },
+      {
+        "id": "D2",
+        "text": "Profile | Keshav | Branch: CSE | CGPA | 7.1 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "h-neg-03-previous-policy-withdrawn-replaced-pass",
+    "trap_type": "negation_and_exception",
+    "question": "Is Bela eligible for Verbena?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Verbena Final Policy (Ref: VER/01): Minimum CGPA 8.0 and backlogs are not allowed."
+      },
+      {
+        "id": "D2",
+        "text": "Ref: VER/02 — Notice D1 stands withdrawn and cancelled. Revised Final Policy for Verbena: Minimum CGPA 7.0 and backlogs are not allowed."
+      },
+      {
+        "id": "D3",
+        "text": "Academic Summary | Bela | CGPA | 7.3 | Arrears | 0"
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D3"
+      ]
+    ]
+  }
+]

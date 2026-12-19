@@ -1,0 +1,3493 @@
+[
+  {
+    "id": "aud-a01-final-first-stricter-draft-pass",
+    "trap_type": "draft_vs_final",
+    "question": "Is Karan eligible for Nexa?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy (2026-03-01): Nexa requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "D4",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      },
+      {
+        "id": "D5",
+        "text": "WhatsApp rumour: I heard Nexa raised the cutoff to 8.2."
+      },
+      {
+        "id": "D6",
+        "text": "Badminton court trials start at 6:00 AM near Gate 2."
+      },
+      {
+        "id": "D7",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D8",
+        "text": "Official record: Karan's CGPA is actually 7.3."
+      },
+      {
+        "id": "D9",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D10",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "D11",
+        "text": "Official record: Rina has a CGPA of 6.4 and 1 active backlog."
+      },
+      {
+        "id": "D12",
+        "text": "Wi-Fi maintenance in Lecture Hall 1 from 2:00 PM to 3:00 PM."
+      },
+      {
+        "id": "D13",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D14",
+        "text": "Official record: Karan officially has no active backlogs."
+      },
+      {
+        "id": "D15",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "D16",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "D17",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "D18",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D19",
+        "text": "Draft policy (2026-03-10): Nexa requires CGPA >= 7.8 and zero active backlogs."
+      },
+      {
+        "id": "D20",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D21",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D22",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D23",
+        "text": "Final policy (2026-03-02): Orbit requires CGPA >= 8.0 and zero active backlogs."
+      },
+      {
+        "id": "D24",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D25",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D26",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D8",
+        "D14"
+      ]
+    ]
+  },
+  {
+    "id": "aud-a02-final-first-stricter-draft-fail",
+    "trap_type": "draft_vs_final",
+    "question": "Is Karan eligible for Nexa?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy (2026-03-01): Nexa requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "D4",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      },
+      {
+        "id": "D5",
+        "text": "WhatsApp rumour: I heard Nexa raised the cutoff to 8.2."
+      },
+      {
+        "id": "D6",
+        "text": "Badminton court trials start at 6:00 AM near Gate 2."
+      },
+      {
+        "id": "D7",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D8",
+        "text": "Official record: Karan's CGPA is actually 6.9."
+      },
+      {
+        "id": "D9",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D10",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "D11",
+        "text": "Official record: Rina has a CGPA of 6.4 and 1 active backlog."
+      },
+      {
+        "id": "D12",
+        "text": "Wi-Fi maintenance in Lecture Hall 1 from 2:00 PM to 3:00 PM."
+      },
+      {
+        "id": "D13",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D14",
+        "text": "Official record: Karan officially has no active backlogs."
+      },
+      {
+        "id": "D15",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "D16",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "D17",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "D18",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D19",
+        "text": "Draft policy (2026-03-10): Nexa requires CGPA >= 7.8 and zero active backlogs."
+      },
+      {
+        "id": "D20",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D21",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D22",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D23",
+        "text": "Final policy (2026-03-02): Orbit requires CGPA >= 8.0 and zero active backlogs."
+      },
+      {
+        "id": "D24",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D25",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D26",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D8"
+      ]
+    ]
+  },
+  {
+    "id": "aud-a03-final-last-looser-draft-fail",
+    "trap_type": "draft_vs_final",
+    "question": "Is Meera eligible for Stride?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Draft policy (2026-02-01): Stride requires CGPA >= 6.5 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Placement office note: Interviews start next Monday."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Meera currently has a CGPA of 7.1."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Meera officially has no active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Notice: Bring two printed resumes."
+      },
+      {
+        "id": "D6",
+        "text": "Final policy (2026-02-20): Stride requires CGPA >= 7.5 and zero active backlogs."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D3",
+        "D6"
+      ]
+    ]
+  },
+  {
+    "id": "aud-a04-final-last-looser-draft-pass",
+    "trap_type": "draft_vs_final",
+    "question": "Is Meera eligible for Stride?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Draft policy (2026-02-01): Stride requires CGPA >= 6.5 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Placement office note: Interviews start next Monday."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Meera currently has a CGPA of 7.5."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Meera officially has no active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Notice: Bring two printed resumes."
+      },
+      {
+        "id": "D6",
+        "text": "Final policy (2026-02-20): Stride requires CGPA >= 7.5 and zero active backlogs."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D3",
+        "D4",
+        "D6"
+      ]
+    ]
+  },
+  {
+    "id": "aud-a05-newer-draft-loses-to-older-final",
+    "trap_type": "draft_vs_final",
+    "question": "Is Dev eligible for Orbit?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy (2026-01-15): Orbit requires CGPA >= 7.2 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Draft policy (2026-02-28): Orbit requires CGPA >= 6.5 and zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Dev now has a CGPA of 7.0."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Dev has cleared all backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Campus cafeteria serves poha for breakfast."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-b01-single-correction-filler-pass",
+    "trap_type": "official_correction",
+    "question": "Is Karan eligible for Acme?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Official policy: Acme requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Karan has a CGPA of 6.8."
+      },
+      {
+        "id": "D3",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D4",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D5",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "D6",
+        "text": "Official record: Varun has a CGPA of 8.4 and no active backlogs."
+      },
+      {
+        "id": "D7",
+        "text": "Wi-Fi maintenance in Lecture Hall 1 from 2:00 PM to 3:00 PM."
+      },
+      {
+        "id": "D8",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D9",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "D10",
+        "text": "Exam cell record: Karan currently has zero active backlogs."
+      },
+      {
+        "id": "D11",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "D12",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "D13",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D14",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D15",
+        "text": "My friend said Karan failed two subjects this semester."
+      },
+      {
+        "id": "D16",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D17",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D18",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D19",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D20",
+        "text": "Official correction to D2: Karan's CGPA is actually 7.3."
+      },
+      {
+        "id": "D21",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D22",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D23",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D24",
+        "text": "Official policy: Vertex requires CGPA >= 8.5 and zero active backlogs."
+      },
+      {
+        "id": "D25",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D26",
+        "text": "Book fair stalls will be set up near the main fountain."
+      },
+      {
+        "id": "D27",
+        "text": "Stationery store has new A4 sheets in stock."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D10",
+        "D20"
+      ]
+    ]
+  },
+  {
+    "id": "aud-b02-single-correction-filler-fail",
+    "trap_type": "official_correction",
+    "question": "Is Karan eligible for Acme?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Official policy: Acme requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Karan has a CGPA of 6.8."
+      },
+      {
+        "id": "D3",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D4",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D5",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "D6",
+        "text": "Official record: Varun has a CGPA of 8.4 and no active backlogs."
+      },
+      {
+        "id": "D7",
+        "text": "Wi-Fi maintenance in Lecture Hall 1 from 2:00 PM to 3:00 PM."
+      },
+      {
+        "id": "D8",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D9",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "D10",
+        "text": "Exam cell record: Karan currently has zero active backlogs."
+      },
+      {
+        "id": "D11",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "D12",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "D13",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D14",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D15",
+        "text": "My friend said Karan failed two subjects this semester."
+      },
+      {
+        "id": "D16",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D17",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D18",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D19",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D20",
+        "text": "Official correction to D2: Karan's CGPA is actually 6.9."
+      },
+      {
+        "id": "D21",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D22",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D23",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D24",
+        "text": "Official policy: Vertex requires CGPA >= 8.5 and zero active backlogs."
+      },
+      {
+        "id": "D25",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D26",
+        "text": "Book fair stalls will be set up near the main fountain."
+      },
+      {
+        "id": "D27",
+        "text": "Stationery store has new A4 sheets in stock."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D20"
+      ]
+    ]
+  },
+  {
+    "id": "aud-b03-chain-abc-pass",
+    "trap_type": "official_correction",
+    "question": "Is Neha eligible for Vektor?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Vektor requires CGPA >= 7.5 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Neha has a CGPA of 7.2."
+      },
+      {
+        "id": "D3",
+        "text": "Official correction to D2: Neha currently has a CGPA of 7.8."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Neha officially has zero active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Official correction to D3: Neha in fact has a CGPA of 7.6."
+      },
+      {
+        "id": "D6",
+        "text": "Notice: Auditorium opens at 9 AM."
+      },
+      {
+        "id": "D7",
+        "text": "Library closes at 8 PM."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D4",
+        "D5"
+      ]
+    ]
+  },
+  {
+    "id": "aud-b04-chain-abc-fail",
+    "trap_type": "official_correction",
+    "question": "Is Neha eligible for Vektor?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Vektor requires CGPA >= 7.5 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Neha has a CGPA of 7.2."
+      },
+      {
+        "id": "D3",
+        "text": "Official correction to D2: Neha currently has a CGPA of 7.8."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Neha officially has zero active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Official correction to D3: Neha in fact has a CGPA of 7.4."
+      },
+      {
+        "id": "D6",
+        "text": "Notice: Auditorium opens at 9 AM."
+      },
+      {
+        "id": "D7",
+        "text": "Library closes at 8 PM."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D5"
+      ]
+    ]
+  },
+  {
+    "id": "aud-b05-correction-wrong-student-and-company",
+    "trap_type": "official_correction",
+    "question": "Is Rohit eligible for Pulse?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Pulse requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Rohit currently has a CGPA of 7.4."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Rohit has no active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Mohit has a CGPA of 6.8."
+      },
+      {
+        "id": "D5",
+        "text": "Official correction to D4: Mohit's CGPA is actually 6.1."
+      },
+      {
+        "id": "D6",
+        "text": "Final policy: PulseWave requires CGPA >= 8.5 and zero active backlogs."
+      },
+      {
+        "id": "D7",
+        "text": "Official correction to D6: PulseWave now requires CGPA >= 8.8."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-b06-unofficial-correction-ignored",
+    "trap_type": "official_correction",
+    "question": "Is Priya eligible for Helix?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Helix requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Priya has a CGPA of 7.3."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Priya officially has zero active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "A classmate says D2 is wrong and Priya's CGPA is actually 6.4."
+      },
+      {
+        "id": "D5",
+        "text": "WhatsApp chat: Someone claims Helix only takes 8.0+ CGPA."
+      },
+      {
+        "id": "D6",
+        "text": "Parking permits must be renewed by Friday."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-c01-whatsapp-and-friend-rumour-pass",
+    "trap_type": "unofficial_misleading",
+    "question": "Is Tara eligible for Solis?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D2",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "D3",
+        "text": "Placement office final policy: Solis requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "WhatsApp rumour: Solis only accepts students with CGPA >= 8.0."
+      },
+      {
+        "id": "D5",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "D6",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "D7",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D8",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D9",
+        "text": "Registrar record: Tara in fact has a CGPA of 7.4."
+      },
+      {
+        "id": "D10",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D11",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D12",
+        "text": "My friend said Tara currently has 2 active backlogs."
+      },
+      {
+        "id": "D13",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D14",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D15",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D16",
+        "text": "Exam cell record: Tara officially has zero active backlogs."
+      },
+      {
+        "id": "D17",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D18",
+        "text": "Forwarded message: Solis dropped its cutoff to 6.0 yesterday."
+      },
+      {
+        "id": "D19",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D20",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D21",
+        "text": "Book fair stalls will be set up near the main fountain."
+      },
+      {
+        "id": "D22",
+        "text": "Notice-board gossip: Someone scribbled that Tara has a CGPA of 6.1."
+      },
+      {
+        "id": "D23",
+        "text": "Stationery store has new A4 sheets in stock."
+      },
+      {
+        "id": "D24",
+        "text": "Debate society orientation takes place in Seminar Hall B."
+      },
+      {
+        "id": "D25",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "D26",
+        "text": "Official record: Suman currently has a CGPA of 6.3."
+      },
+      {
+        "id": "D27",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "D28",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D3",
+        "D9",
+        "D16"
+      ]
+    ]
+  },
+  {
+    "id": "aud-c02-whatsapp-and-friend-rumour-fail",
+    "trap_type": "unofficial_misleading",
+    "question": "Is Tara eligible for Solis?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D2",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "D3",
+        "text": "Placement office final policy: Solis requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "WhatsApp rumour: Solis only accepts students with CGPA >= 8.0."
+      },
+      {
+        "id": "D5",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "D6",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "D7",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D8",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D9",
+        "text": "Registrar record: Tara in fact has a CGPA of 7.4."
+      },
+      {
+        "id": "D10",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D11",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D12",
+        "text": "My friend said Tara cleared all her backlogs."
+      },
+      {
+        "id": "D13",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D14",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D15",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D16",
+        "text": "Exam cell record: Tara currently has 1 active backlog."
+      },
+      {
+        "id": "D17",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D18",
+        "text": "Forwarded message: Solis dropped its cutoff to 6.0 yesterday."
+      },
+      {
+        "id": "D19",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D20",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D21",
+        "text": "Book fair stalls will be set up near the main fountain."
+      },
+      {
+        "id": "D22",
+        "text": "Notice-board gossip: Someone scribbled that Tara has a CGPA of 6.1."
+      },
+      {
+        "id": "D23",
+        "text": "Stationery store has new A4 sheets in stock."
+      },
+      {
+        "id": "D24",
+        "text": "Debate society orientation takes place in Seminar Hall B."
+      },
+      {
+        "id": "D25",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "D26",
+        "text": "Official record: Suman currently has a CGPA of 6.3."
+      },
+      {
+        "id": "D27",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "D28",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D3",
+        "D16"
+      ]
+    ]
+  },
+  {
+    "id": "aud-c03-forwarded-msg-cannot-lower-cutoff",
+    "trap_type": "unofficial_misleading",
+    "question": "Is Omar eligible for Kinetix?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Kinetix requires CGPA >= 7.5 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Omar now has a CGPA of 7.2."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Omar has no active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Forwarded message: Kinetix lowered its cutoff to 7.0."
+      },
+      {
+        "id": "D5",
+        "text": "Notice-board gossip: Heard Kinetix accepts CGPA >= 6.8 now."
+      },
+      {
+        "id": "D6",
+        "text": "Badminton trials start at 6 AM."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-c04-only-unofficial-backlog-record",
+    "trap_type": "unofficial_misleading",
+    "question": "Is Ananya eligible for Vega?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Vega requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Ananya in fact has a CGPA of 7.6."
+      },
+      {
+        "id": "D3",
+        "text": "WhatsApp rumour: Ananya has zero active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "My friend said Ananya actually has 1 active backlog."
+      },
+      {
+        "id": "D5",
+        "text": "Forwarded message: No backlog check needed this year."
+      },
+      {
+        "id": "D6",
+        "text": "Shuttle bus departs at 8:15 AM."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-d01-similar-student-names-pass",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Asha eligible for Nexa?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Nexa requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Aisha has a CGPA of 6.1 and 2 active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Ashar has a CGPA of 5.9 and 1 active backlog."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Asha's CGPA is currently 7.4."
+      },
+      {
+        "id": "D5",
+        "text": "Official record: Asha officially has no active backlogs."
+      },
+      {
+        "id": "D6",
+        "text": "Final policy: Nexa Labs requires CGPA >= 8.5 and zero active backlogs."
+      },
+      {
+        "id": "D7",
+        "text": "Final policy: Nexus requires CGPA >= 8.0 and zero active backlogs."
+      },
+      {
+        "id": "D8",
+        "text": "Hostel gate curfew is 10:30 PM."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D4",
+        "D5"
+      ]
+    ]
+  },
+  {
+    "id": "aud-d02-similar-student-names-fail",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Asha eligible for Nexa?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Nexa requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Aisha has a CGPA of 6.1 and 2 active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Ashar has a CGPA of 5.9 and 1 active backlog."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Asha's CGPA is currently 6.8."
+      },
+      {
+        "id": "D5",
+        "text": "Official record: Asha officially has no active backlogs."
+      },
+      {
+        "id": "D6",
+        "text": "Final policy: Nexa Labs requires CGPA >= 8.5 and zero active backlogs."
+      },
+      {
+        "id": "D7",
+        "text": "Final policy: Nexus requires CGPA >= 8.0 and zero active backlogs."
+      },
+      {
+        "id": "D8",
+        "text": "Hostel gate curfew is 10:30 PM."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "aud-d03-similar-company-names-pass",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Kabir eligible for Nexa?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Nexa requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy: Nexa Labs requires CGPA >= 8.5 and zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Final policy: Nexus requires CGPA >= 8.0 and zero history of backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Kabir now has a CGPA of 7.2."
+      },
+      {
+        "id": "D5",
+        "text": "Official record: Kabir has cleared all backlogs."
+      },
+      {
+        "id": "D6",
+        "text": "Official record: Ashar has a CGPA of 8.9."
+      },
+      {
+        "id": "D7",
+        "text": "Wi-Fi maintenance in Lecture Hall 1."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D4",
+        "D5"
+      ]
+    ]
+  },
+  {
+    "id": "aud-d04-only-wrong-company-policies",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Riya eligible for Nexa Labs?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Nexa requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy: Nexus requires CGPA >= 7.5 and zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Riya has a CGPA of 8.0."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Riya officially has zero active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Draft note: Alumni talk on Tuesday."
+      },
+      {
+        "id": "D6",
+        "text": "Cafeteria menu is posted downstairs."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D3",
+        "D4"
+      ],
+      [
+        "D1",
+        "D2"
+      ],
+      [
+        "D1"
+      ],
+      [
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-e01-cgpa-7-vs-700-pass",
+    "trap_type": "boundary_values",
+    "question": "Is Diya eligible for Zenith?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Zenith requires CGPA >= 7.00 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Diya currently has a CGPA of 7."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Diya has cleared all backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Notice: Bring college ID card."
+      },
+      {
+        "id": "D5",
+        "text": "WhatsApp chat: Heard Zenith cutoff is 7.5."
+      },
+      {
+        "id": "D6",
+        "text": "Robotics club meets in Room 204."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-e02-cgpa-699-vs-700-fail",
+    "trap_type": "boundary_values",
+    "question": "Is Diya eligible for Zenith?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Zenith requires CGPA >= 7.00 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Diya currently has a CGPA of 6.99."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Diya has cleared all backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Notice: Bring college ID card."
+      },
+      {
+        "id": "D5",
+        "text": "WhatsApp chat: Heard Zenith cutoff is 7.5."
+      },
+      {
+        "id": "D6",
+        "text": "Robotics club meets in Room 204."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-e03-history-backlogs-all-cleared-pass",
+    "trap_type": "boundary_values",
+    "question": "Is Arjun eligible for Nova?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Nova requires CGPA >= 6.5 and no active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Arjun's CGPA is in fact 7.1."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Arjun has a history of backlogs, all cleared."
+      },
+      {
+        "id": "D4",
+        "text": "Notice: Dress code is formal."
+      },
+      {
+        "id": "D5",
+        "text": "Sports fest registration is open."
+      },
+      {
+        "id": "D6",
+        "text": "Library closes at 8 PM."
+      },
+      {
+        "id": "D7",
+        "text": "Print shop is out of covers."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-e04-one-active-backlog-fail",
+    "trap_type": "boundary_values",
+    "question": "Is Arjun eligible for Nova?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Nova requires CGPA >= 6.5 and no active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Arjun's CGPA is in fact 7.1."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Arjun currently has 1 active backlog."
+      },
+      {
+        "id": "D4",
+        "text": "Notice: Dress code is formal."
+      },
+      {
+        "id": "D5",
+        "text": "Sports fest registration is open."
+      },
+      {
+        "id": "D6",
+        "text": "Library closes at 8 PM."
+      },
+      {
+        "id": "D7",
+        "text": "Print shop is out of covers."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-e05-exact-threshold-and-zero-numeric-backlog",
+    "trap_type": "boundary_values",
+    "question": "Is Sana eligible for Apex?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Apex requires CGPA >= 7.0 and at most 0 active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Sana's CGPA is now 7.0."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Sana active backlogs: 0."
+      },
+      {
+        "id": "D4",
+        "text": "Notice: Pre-placement talk starts at 10 AM."
+      },
+      {
+        "id": "D5",
+        "text": "Canteen opens late on Thursday."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-f01-active-backlog-missing-cgpa-fail",
+    "trap_type": "disqualifier_plus_missing",
+    "question": "Is Vikram eligible for Crest?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D2",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D3",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D4",
+        "text": "Official final policy: Crest requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D6",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D7",
+        "text": "I heard from a classmate that Vikram has a CGPA of 7.9."
+      },
+      {
+        "id": "D8",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D9",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D10",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D11",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D12",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D13",
+        "text": "Exam cell record: Vikram officially has 1 active backlog."
+      },
+      {
+        "id": "D14",
+        "text": "Book fair stalls will be set up near the main fountain."
+      },
+      {
+        "id": "D15",
+        "text": "Stationery store has new A4 sheets in stock."
+      },
+      {
+        "id": "D16",
+        "text": "Debate society orientation takes place in Seminar Hall B."
+      },
+      {
+        "id": "D17",
+        "text": "Official record: Vikramjit has a CGPA of 7.6 and no active backlogs."
+      },
+      {
+        "id": "D18",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "D19",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "D20",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      },
+      {
+        "id": "D21",
+        "text": "Draft policy: Crest requires CGPA >= 8.0 and zero active backlogs."
+      },
+      {
+        "id": "D22",
+        "text": "Badminton court trials start at 6:00 AM near Gate 2."
+      },
+      {
+        "id": "D23",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D24",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D25",
+        "text": "Official final policy: Beacon requires CGPA >= 6.5 and zero active backlogs."
+      },
+      {
+        "id": "D26",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "D27",
+        "text": "Forwarded chat: Vikram probably passed every course."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D4",
+        "D13"
+      ]
+    ]
+  },
+  {
+    "id": "aud-f02-no-backlogs-missing-cgpa-insufficient",
+    "trap_type": "disqualifier_plus_missing",
+    "question": "Is Vikram eligible for Crest?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D2",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D3",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D4",
+        "text": "Official final policy: Crest requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D6",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D7",
+        "text": "I heard from a classmate that Vikram has a CGPA of 7.9."
+      },
+      {
+        "id": "D8",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D9",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D10",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D11",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D12",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D13",
+        "text": "Exam cell record: Vikram officially has no backlogs."
+      },
+      {
+        "id": "D14",
+        "text": "Book fair stalls will be set up near the main fountain."
+      },
+      {
+        "id": "D15",
+        "text": "Stationery store has new A4 sheets in stock."
+      },
+      {
+        "id": "D16",
+        "text": "Debate society orientation takes place in Seminar Hall B."
+      },
+      {
+        "id": "D17",
+        "text": "Official record: Vikramjit has a CGPA of 7.6 and no active backlogs."
+      },
+      {
+        "id": "D18",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "D19",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "D20",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      },
+      {
+        "id": "D21",
+        "text": "Draft policy: Crest requires CGPA >= 8.0 and zero active backlogs."
+      },
+      {
+        "id": "D22",
+        "text": "Badminton court trials start at 6:00 AM near Gate 2."
+      },
+      {
+        "id": "D23",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D24",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D25",
+        "text": "Official final policy: Beacon requires CGPA >= 6.5 and zero active backlogs."
+      },
+      {
+        "id": "D26",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "D27",
+        "text": "Forwarded chat: Vikram probably passed every course."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D4",
+        "D13"
+      ]
+    ]
+  },
+  {
+    "id": "aud-f03-low-cgpa-missing-backlog-fail",
+    "trap_type": "disqualifier_plus_missing",
+    "question": "Is Nisha eligible for Delta?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Delta requires CGPA >= 7.5 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Nisha's CGPA is in fact 7.1."
+      },
+      {
+        "id": "D3",
+        "text": "WhatsApp chat: I think Nisha has no backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Tanvi has zero active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Book fair stalls open near the fountain."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-g01-missing-cgpa-record",
+    "trap_type": "missing_evidence",
+    "question": "Is Leela eligible for Orion?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Orion requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Leela officially has no active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Notice: Bring passport-size photos."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Sneha has a CGPA of 7.9."
+      },
+      {
+        "id": "D5",
+        "text": "Shuttle bus skips the stadium stop."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-g02-missing-backlog-record",
+    "trap_type": "missing_evidence",
+    "question": "Is Kabir eligible for Lyra?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Lyra requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Kabir's CGPA is currently 7.8."
+      },
+      {
+        "id": "D3",
+        "text": "Draft note: Placement desk closes at 5 PM."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Aarav has zero active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Water cooler on Floor 3 is under repair."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-g03-missing-policy-entirely",
+    "trap_type": "missing_evidence",
+    "question": "Is Maya eligible for Quanta?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Official record: Maya currently has a CGPA of 8.1."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Maya officially has zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Campus notice: Placement week starts Monday."
+      },
+      {
+        "id": "D4",
+        "text": "Library quiet floor closes at 8:00 PM."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-h01-two-official-cgpa-conflict",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Pooja eligible for Micron?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Micron requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Registrar record: Pooja has a CGPA of 7.4."
+      },
+      {
+        "id": "D3",
+        "text": "Exam cell record: Pooja has a CGPA of 6.6."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Pooja has zero active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Notice: Auditorium opens at 9 AM."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      [
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-h02-two-final-policies-conflict",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Vivek eligible for Coral?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Coral requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy: Coral requires CGPA >= 7.8 and zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Vivek has a CGPA of 7.3."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Vivek has no active backlogs."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-h03-backlog-conflict-cgpa-passes",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Aman eligible for Helio?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Badminton court trials start at 6:00 AM near Gate 2."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy: Helio requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D4",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D5",
+        "text": "WhatsApp rumour: I heard Aman cleared everything."
+      },
+      {
+        "id": "D6",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "D7",
+        "text": "Wi-Fi maintenance in Lecture Hall 1 from 2:00 PM to 3:00 PM."
+      },
+      {
+        "id": "D8",
+        "text": "Official record: Aman currently has a CGPA of 7.5."
+      },
+      {
+        "id": "D9",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D10",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "D11",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "D12",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "D13",
+        "text": "Registrar record: Aman has zero active backlogs."
+      },
+      {
+        "id": "D14",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D15",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D16",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D17",
+        "text": "Official record: Amanjeet has a CGPA of 6.1 and 2 active backlogs."
+      },
+      {
+        "id": "D18",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D19",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D20",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D21",
+        "text": "Exam cell record: Aman has 1 active backlog."
+      },
+      {
+        "id": "D22",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D23",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D24",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D25",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D26",
+        "text": "Book fair stalls will be set up near the main fountain."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D13",
+        "D21"
+      ],
+      [
+        "D13",
+        "D21"
+      ]
+    ]
+  },
+  {
+    "id": "aud-h04-backlog-conflict-disqualified-by-cgpa",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Aman eligible for Helio?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Badminton court trials start at 6:00 AM near Gate 2."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy: Helio requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D4",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D5",
+        "text": "WhatsApp rumour: I heard Aman cleared everything."
+      },
+      {
+        "id": "D6",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "D7",
+        "text": "Wi-Fi maintenance in Lecture Hall 1 from 2:00 PM to 3:00 PM."
+      },
+      {
+        "id": "D8",
+        "text": "Official record: Aman currently has a CGPA of 6.4."
+      },
+      {
+        "id": "D9",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D10",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "D11",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "D12",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "D13",
+        "text": "Registrar record: Aman has zero active backlogs."
+      },
+      {
+        "id": "D14",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D15",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D16",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D17",
+        "text": "Official record: Amanjeet has a CGPA of 6.1 and 2 active backlogs."
+      },
+      {
+        "id": "D18",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D19",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D20",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D21",
+        "text": "Exam cell record: Aman has 1 active backlog."
+      },
+      {
+        "id": "D22",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D23",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D24",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D25",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D26",
+        "text": "Book fair stalls will be set up near the main fountain."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D8"
+      ]
+    ]
+  },
+  {
+    "id": "aud-h05-two-official-records-agree",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Isha eligible for Spectra?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Spectra requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Registrar record: Isha has a CGPA of 7.4."
+      },
+      {
+        "id": "D3",
+        "text": "Exam cell record: Isha has a CGPA of 7.4."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Isha officially has zero active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Library closes at 8 PM."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      [
+        "D1",
+        "D3",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "aud-i01-three-criteria-branch-pass",
+    "trap_type": "extra_requirements",
+    "question": "Is Rohan eligible for ByteWorks?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: ByteWorks requires CGPA >= 7.0, zero active backlogs, and allowed branches: CSE, IT."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Rohan has a CGPA of 7.4."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Rohan has no active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Rohan branch is CSE."
+      },
+      {
+        "id": "D5",
+        "text": "Shuttle bus skips Gate 2."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "aud-i02-three-criteria-branch-fail",
+    "trap_type": "extra_requirements",
+    "question": "Is Rohan eligible for ByteWorks?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: ByteWorks requires CGPA >= 7.0, zero active backlogs, and allowed branches: CSE, IT."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Rohan has a CGPA of 7.4."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Rohan has no active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Rohan branch is MECH."
+      },
+      {
+        "id": "D5",
+        "text": "Shuttle bus skips Gate 2."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "aud-i03-attendance-disqualifier-big",
+    "trap_type": "extra_requirements",
+    "question": "Is Kavya eligible for FinCore?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Wi-Fi maintenance in Lecture Hall 1 from 2:00 PM to 3:00 PM."
+      },
+      {
+        "id": "D2",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D3",
+        "text": "Final policy: FinCore requires CGPA >= 7.0, zero active backlogs, and minimum attendance of 75%."
+      },
+      {
+        "id": "D4",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "D5",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "D6",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "D7",
+        "text": "Official record: Kavya has a CGPA of 7.6."
+      },
+      {
+        "id": "D8",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D9",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D10",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D11",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D12",
+        "text": "Official record: Kavya has zero active backlogs."
+      },
+      {
+        "id": "D13",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D14",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D15",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D16",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D17",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D18",
+        "text": "Official record: Kavya attendance is 72%."
+      },
+      {
+        "id": "D19",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D20",
+        "text": "Book fair stalls will be set up near the main fountain."
+      },
+      {
+        "id": "D21",
+        "text": "Stationery store has new A4 sheets in stock."
+      },
+      {
+        "id": "D22",
+        "text": "Debate society orientation takes place in Seminar Hall B."
+      },
+      {
+        "id": "D23",
+        "text": "WhatsApp rumour: FinCore waived the attendance rule."
+      },
+      {
+        "id": "D24",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "D25",
+        "text": "Official record: Kavyansh attendance is 88%."
+      },
+      {
+        "id": "D26",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "D27",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D3",
+        "D18"
+      ]
+    ]
+  },
+  {
+    "id": "aud-i04-tenth-twelfth-percentage-fail-big",
+    "trap_type": "extra_requirements",
+    "question": "Is Nikhil eligible for GridSoft?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy: GridSoft requires CGPA >= 7.0, zero active backlogs, 10th percentage >= 80%, and 12th percentage >= 75%."
+      },
+      {
+        "id": "D3",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "D4",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "D5",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D6",
+        "text": "Official record: Nikhil has a CGPA of 7.8."
+      },
+      {
+        "id": "D7",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D8",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D9",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D10",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D11",
+        "text": "Official record: Nikhil has no active backlogs."
+      },
+      {
+        "id": "D12",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D13",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D14",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D15",
+        "text": "Official record: Nikhil scored 82% in 10th."
+      },
+      {
+        "id": "D16",
+        "text": "Book fair stalls will be set up near the main fountain."
+      },
+      {
+        "id": "D17",
+        "text": "Stationery store has new A4 sheets in stock."
+      },
+      {
+        "id": "D18",
+        "text": "Debate society orientation takes place in Seminar Hall B."
+      },
+      {
+        "id": "D19",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "D20",
+        "text": "Official record: Nikhil scored 72% in 12th."
+      },
+      {
+        "id": "D21",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "D22",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      },
+      {
+        "id": "D23",
+        "text": "Badminton court trials start at 6:00 AM near Gate 2."
+      },
+      {
+        "id": "D24",
+        "text": "Official record: Nikhila scored 85% in 12th."
+      },
+      {
+        "id": "D25",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D26",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D27",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D20"
+      ]
+    ]
+  },
+  {
+    "id": "aud-i05-internship-requirement-fail",
+    "trap_type": "extra_requirements",
+    "question": "Is Simran eligible for CloudNine?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: CloudNine requires CGPA >= 7.0, zero active backlogs, and a completed summer internship."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Simran has a CGPA of 8.0."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Simran has zero active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Simran has not completed any summer internship."
+      },
+      {
+        "id": "D5",
+        "text": "Cafeteria serves idli on Friday."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "aud-i06-certification-and-deadline-fail",
+    "trap_type": "extra_requirements",
+    "question": "Is Yash eligible for DataCraft?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: DataCraft requires CGPA >= 7.0, zero active backlogs, AWS certification, and registration before 2026-03-01."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Yash has a CGPA of 7.6."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Yash has zero active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Yash does not hold an AWS certification."
+      },
+      {
+        "id": "D5",
+        "text": "Official record: Yash registered on 2026-02-20."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "aud-j01-must-not-exceed-not-below-unicode-pass",
+    "trap_type": "phrasing_variety",
+    "question": "Is Karan eligible for Signal?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Signal requires CGPA not below 7.0 and active backlogs must not exceed 1."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Karan\u2019s CGPA is \u201c7.0\u201d."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Karan has 1 active backlog."
+      },
+      {
+        "id": "D4",
+        "text": "Notice \u2013 bring a pen to the exam hall."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-j02-must-not-exceed-not-below-unicode-fail",
+    "trap_type": "phrasing_variety",
+    "question": "Is Karan eligible for Signal?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Signal requires CGPA not below 7.0 and active backlogs must not exceed 1."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Karan\u2019s CGPA is \u201c7.0\u201d."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Karan has 2 active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Notice \u2013 bring a pen to the exam hall."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-j03-fewer-than-2-backlogs-fail",
+    "trap_type": "phrasing_variety",
+    "question": "Is Aditi eligible for Nimbus?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy \u2013 Nimbus requires at least 7.5 CGPA and fewer than 2 active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Aditi\u2019s CGPA is 7.5."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Aditi has 2 active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Hostel notice: Gate closes at 10:30 PM."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-j04-no-more-than-0-minimum-cgpa-pass",
+    "trap_type": "phrasing_variety",
+    "question": "Is Harsh eligible for Kinetic?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Kinetic requires minimum CGPA 7.0 and no more than 0 active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Harsh has a CGPA of 7.0."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Harsh has 0 active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Library reminder: Return books before Friday."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-j05-at-most-and-unicode-gte-pass",
+    "trap_type": "phrasing_variety",
+    "question": "Is Ritu eligible for Lumen?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Lumen requires CGPA \u2265 7.2 and at most 1 active backlog."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Ritu has a CGPA of 7.2."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Ritu currently has 1 active backlog."
+      },
+      {
+        "id": "D4",
+        "text": "Notice: Workshop begins at 2 PM."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-j06-unicode-emdash-fewer-than-1-fail",
+    "trap_type": "phrasing_variety",
+    "question": "Is Zoya eligible for Prism?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy \u2014 Prism requires CGPA \u2265 7.0 and active backlogs fewer than 1."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Zoya\u2019s CGPA is \u201c7.1\u201d."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Zoya has 1 active backlog."
+      },
+      {
+        "id": "D4",
+        "text": "Parking permits renew next Monday."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-k01-duplicate-cgpa-pass-big",
+    "trap_type": "minimality_and_duplicates",
+    "question": "Is Tanmay eligible for Atlas?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy: Atlas requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "D4",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D5",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D6",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D7",
+        "text": "Registrar record: Tanmay has a CGPA of 7.4."
+      },
+      {
+        "id": "D8",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D9",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D10",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D11",
+        "text": "Book fair stalls will be set up near the main fountain."
+      },
+      {
+        "id": "D12",
+        "text": "Stationery store has new A4 sheets in stock."
+      },
+      {
+        "id": "D13",
+        "text": "Debate society orientation takes place in Seminar Hall B."
+      },
+      {
+        "id": "D14",
+        "text": "Official record: Tanmay has zero active backlogs."
+      },
+      {
+        "id": "D15",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "D16",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "D17",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      },
+      {
+        "id": "D18",
+        "text": "Badminton court trials start at 6:00 AM near Gate 2."
+      },
+      {
+        "id": "D19",
+        "text": "Transcript summary: Tanmay has a CGPA of 7.4."
+      },
+      {
+        "id": "D20",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D21",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D22",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "D23",
+        "text": "Notice: Dress code is smart casual."
+      },
+      {
+        "id": "D24",
+        "text": "Wi-Fi maintenance in Lecture Hall 1 from 2:00 PM to 3:00 PM."
+      },
+      {
+        "id": "D25",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D26",
+        "text": "Photography club submissions close on Friday evening."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D7",
+        "D14"
+      ],
+      [
+        "D2",
+        "D14",
+        "D19"
+      ]
+    ]
+  },
+  {
+    "id": "aud-k02-duplicate-failing-cgpa-big",
+    "trap_type": "minimality_and_duplicates",
+    "question": "Is Tanmay eligible for Atlas?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy: Atlas requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "D4",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "D5",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      },
+      {
+        "id": "D6",
+        "text": "Astronomy night telescope viewing is postponed due to clouds."
+      },
+      {
+        "id": "D7",
+        "text": "Registrar record: Tanmay has a CGPA of 6.5."
+      },
+      {
+        "id": "D8",
+        "text": "Bicycle air pump station is now open behind the gym."
+      },
+      {
+        "id": "D9",
+        "text": "Book fair stalls will be set up near the main fountain."
+      },
+      {
+        "id": "D10",
+        "text": "Stationery store has new A4 sheets in stock."
+      },
+      {
+        "id": "D11",
+        "text": "Debate society orientation takes place in Seminar Hall B."
+      },
+      {
+        "id": "D12",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "D13",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "D14",
+        "text": "Official record: Tanmay has zero active backlogs."
+      },
+      {
+        "id": "D15",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      },
+      {
+        "id": "D16",
+        "text": "Badminton court trials start at 6:00 AM near Gate 2."
+      },
+      {
+        "id": "D17",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "D18",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "D19",
+        "text": "Transcript summary: Tanmay has a CGPA of 6.5."
+      },
+      {
+        "id": "D20",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "D21",
+        "text": "Wi-Fi maintenance in Lecture Hall 1 from 2:00 PM to 3:00 PM."
+      },
+      {
+        "id": "D22",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "D23",
+        "text": "Notice: Dress code is smart casual."
+      },
+      {
+        "id": "D24",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "D25",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "D26",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D2",
+        "D7"
+      ],
+      [
+        "D2",
+        "D19"
+      ]
+    ]
+  },
+  {
+    "id": "aud-k03-duplicate-backlog-with-padding",
+    "trap_type": "minimality_and_duplicates",
+    "question": "Is Ira eligible for Flux?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Flux requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Ira has a CGPA of 7.8."
+      },
+      {
+        "id": "D3",
+        "text": "Exam cell record: Ira has zero active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Alumni talk on Tuesday at 4 PM."
+      },
+      {
+        "id": "D5",
+        "text": "Cafeteria closes early today."
+      },
+      {
+        "id": "D6",
+        "text": "Registrar record: Ira has zero active backlogs."
+      },
+      {
+        "id": "D7",
+        "text": "Library book fair starts tomorrow."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      [
+        "D1",
+        "D2",
+        "D6"
+      ]
+    ]
+  },
+  {
+    "id": "aud-k04-duplicate-final-policy",
+    "trap_type": "minimality_and_duplicates",
+    "question": "Is Nitin eligible for Beacon?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Beacon requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Lost umbrella found near lab 2."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Nitin has a CGPA of 7.3."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Nitin has no active backlogs."
+      },
+      {
+        "id": "D5",
+        "text": "Final policy: Beacon requires CGPA >= 7.0 and zero active backlogs."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3",
+        "D4"
+      ],
+      [
+        "D3",
+        "D4",
+        "D5"
+      ]
+    ]
+  },
+  {
+    "id": "aud-l01-non-d-ids-shuffled-big",
+    "trap_type": "non_standard_ids_and_order",
+    "question": "Is Varsha eligible for Cobalt?",
+    "documents": [
+      {
+        "id": "misc_10",
+        "text": "Campus cafeteria lunch today is dal rice and chapati."
+      },
+      {
+        "id": "misc_11",
+        "text": "Library quiet floor closes at 8:00 PM this Friday."
+      },
+      {
+        "id": "misc_12",
+        "text": "Parking permits for Block C bikes must be renewed by Monday."
+      },
+      {
+        "id": "R12",
+        "text": "Official correction to doc_3: Varsha's CGPA is actually 7.5."
+      },
+      {
+        "id": "misc_13",
+        "text": "Badminton court trials start at 6:00 AM near Gate 2."
+      },
+      {
+        "id": "misc_14",
+        "text": "Robotics club weekly meetup is moved to Room 204."
+      },
+      {
+        "id": "misc_15",
+        "text": "Hostel main gate curfew remains 10:30 PM on weekdays."
+      },
+      {
+        "id": "misc_16",
+        "text": "Shuttle bus route B will skip the stadium stop today."
+      },
+      {
+        "id": "rec-07",
+        "text": "Official record: Varsha officially has no active backlogs."
+      },
+      {
+        "id": "misc_17",
+        "text": "Wi-Fi maintenance in Lecture Hall 1 from 2:00 PM to 3:00 PM."
+      },
+      {
+        "id": "misc_18",
+        "text": "Alumni career talk on cloud systems is scheduled for Tuesday."
+      },
+      {
+        "id": "chat_1",
+        "text": "WhatsApp rumour: Varsha has 2 active backlogs."
+      },
+      {
+        "id": "misc_19",
+        "text": "Photography club submissions close on Friday evening."
+      },
+      {
+        "id": "misc_20",
+        "text": "Lost blue umbrella found near the chemistry corridor."
+      },
+      {
+        "id": "misc_21",
+        "text": "Sports fest volunteer registration desk opens near the lawn."
+      },
+      {
+        "id": "doc_3",
+        "text": "Official record: Varsha has a CGPA of 6.7."
+      },
+      {
+        "id": "misc_22",
+        "text": "Semester exam seating chart for ECE is posted at the office."
+      },
+      {
+        "id": "other_2",
+        "text": "Official record: Varshini has a CGPA of 6.0."
+      },
+      {
+        "id": "misc_23",
+        "text": "ID card replacement counter works only between 10 AM and noon."
+      },
+      {
+        "id": "misc_24",
+        "text": "Cultural committee rehearsal will be held in the auditorium."
+      },
+      {
+        "id": "misc_25",
+        "text": "Water cooler on Floor 3 of Block A is under repair."
+      },
+      {
+        "id": "draft_9",
+        "text": "Draft policy: Cobalt requires CGPA >= 8.0 and zero active backlogs."
+      },
+      {
+        "id": "misc_26",
+        "text": "Blood donation camp starts next Wednesday at the health center."
+      },
+      {
+        "id": "misc_27",
+        "text": "Print shop is out of spiral binding covers until tomorrow."
+      },
+      {
+        "id": "pol-44",
+        "text": "Final policy: Cobalt requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "misc_28",
+        "text": "Music room booking sheet is kept with the ground floor guard."
+      },
+      {
+        "id": "misc_29",
+        "text": "Canteen tea stall will open 30 minutes late on Thursday."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "R12",
+        "rec-07",
+        "pol-44"
+      ]
+    ]
+  },
+  {
+    "id": "aud-l02-non-d-ids-correction-before-original-fail",
+    "trap_type": "non_standard_ids_and_order",
+    "question": "Is Sameer eligible for Terra?",
+    "documents": [
+      {
+        "id": "rec-17",
+        "text": "Official correction to doc_9: Sameer's CGPA is actually 6.8."
+      },
+      {
+        "id": "note-2",
+        "text": "Library closes at 8 PM."
+      },
+      {
+        "id": "memo_b",
+        "text": "Official record: Sameer has zero active backlogs."
+      },
+      {
+        "id": "doc_9",
+        "text": "Official record: Sameer has a CGPA of 7.6."
+      },
+      {
+        "id": "R04",
+        "text": "Final policy: Terra requires CGPA >= 7.0 and zero active backlogs."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "R04",
+        "rec-17"
+      ]
+    ]
+  },
+  {
+    "id": "aud-l03-non-d-ids-draft-before-final-fail",
+    "trap_type": "non_standard_ids_and_order",
+    "question": "Is Kriti eligible for Quartz?",
+    "documents": [
+      {
+        "id": "R-08",
+        "text": "Draft policy (2026-04-01): Quartz requires CGPA >= 6.5 and zero active backlogs."
+      },
+      {
+        "id": "A_1",
+        "text": "Official record: Kriti has a CGPA of 7.0."
+      },
+      {
+        "id": "M3",
+        "text": "Official record: Kriti has zero active backlogs."
+      },
+      {
+        "id": "Z2",
+        "text": "Final policy (2026-03-15): Quartz requires CGPA >= 7.4 and zero active backlogs."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "A_1",
+        "Z2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-l04-non-d-ids-missing-backlog",
+    "trap_type": "non_standard_ids_and_order",
+    "question": "Is Pranav eligible for Opal?",
+    "documents": [
+      {
+        "id": "n_400",
+        "text": "Shuttle bus leaves at 9 AM."
+      },
+      {
+        "id": "s_200",
+        "text": "Official record: Pranav has a CGPA of 7.9."
+      },
+      {
+        "id": "p_100",
+        "text": "Final policy: Opal requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "s_201",
+        "text": "Official record: Pranavi has zero active backlogs."
+      },
+      {
+        "id": "c_300",
+        "text": "WhatsApp rumour: Pranav has no backlogs."
+      }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [
+      [
+        "p_100",
+        "s_200"
+      ]
+    ]
+  },
+  {
+    "id": "aud-l05-non-d-ids-shuffled-chain-pass",
+    "trap_type": "non_standard_ids_and_order",
+    "question": "Is Deepa eligible for Jade?",
+    "documents": [
+      {
+        "id": "rec-c",
+        "text": "Official correction to rec-b: Deepa in fact has a CGPA of 7.4."
+      },
+      {
+        "id": "bkl-y",
+        "text": "Official record: Deepa has zero active backlogs."
+      },
+      {
+        "id": "rec-a",
+        "text": "Official record: Deepa has a CGPA of 6.5."
+      },
+      {
+        "id": "pol-x",
+        "text": "Final policy: Jade requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "rec-b",
+        "text": "Official correction to rec-a: Deepa has a CGPA of 6.9."
+      }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [
+      [
+        "rec-c",
+        "bkl-y",
+        "pol-x"
+      ]
+    ]
+  },
+  {
+    "id": "aud-m01-minimal-two-docs-ineligible",
+    "trap_type": "minimal_ineligible",
+    "question": "Is Aarav eligible for Spire?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Spire requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Aarav has a CGPA of 6.4."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Aarav has zero active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Campus notice: Sports day is Friday."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ]
+    ]
+  },
+  {
+    "id": "aud-m02-two-disqualifiers-cite-one",
+    "trap_type": "minimal_ineligible",
+    "question": "Is Tina eligible for Drift?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Drift requires CGPA >= 7.0 and zero active backlogs."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Tina has a CGPA of 6.2."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Tina has 2 active backlogs."
+      },
+      {
+        "id": "D4",
+        "text": "Notice: Bring ID card."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ],
+      [
+        "D1",
+        "D3"
+      ]
+    ]
+  },
+  {
+    "id": "aud-m03-three-disqualifiers-cite-one",
+    "trap_type": "minimal_ineligible",
+    "question": "Is Mohan eligible for Foundry?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Foundry requires CGPA >= 7.5, zero active backlogs, and attendance >= 75%."
+      },
+      {
+        "id": "D2",
+        "text": "Official record: Mohan has a CGPA of 6.0."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Mohan has 1 active backlog."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Mohan attendance is 60%."
+      },
+      {
+        "id": "D5",
+        "text": "Library reminder."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D2"
+      ],
+      [
+        "D1",
+        "D3"
+      ],
+      [
+        "D1",
+        "D4"
+      ]
+    ]
+  },
+  {
+    "id": "aud-m04-split-policy-two-disqualifiers",
+    "trap_type": "minimal_ineligible",
+    "question": "Is Kavita eligible for Anchor?",
+    "documents": [
+      {
+        "id": "D1",
+        "text": "Final policy: Anchor requires CGPA >= 7.0."
+      },
+      {
+        "id": "D2",
+        "text": "Final policy: Anchor requires zero active backlogs."
+      },
+      {
+        "id": "D3",
+        "text": "Official record: Kavita has a CGPA of 6.3."
+      },
+      {
+        "id": "D4",
+        "text": "Official record: Kavita has 2 active backlogs."
+      }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [
+      [
+        "D1",
+        "D3"
+      ],
+      [
+        "D2",
+        "D4"
+      ]
+    ]
+  }
+]

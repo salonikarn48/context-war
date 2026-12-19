@@ -1,0 +1,920 @@
+[
+  {
+    "id": "dvf-01a-final-beats-stricter-draft-pass",
+    "trap_type": "draft_vs_final",
+    "question": "Is Maya eligible for Vertex?",
+    "documents": [
+      { "id": "D1", "text": "DRAFT MEMO (for internal review only): Vertex placement drive requires a minimum CGPA of 7.8 and zero active backlogs." },
+      { "id": "D2", "text": "Final Placement Notice — Vertex Drive 2026:\n• Minimum CGPA: 7.0\n• Active backlogs allowed: 0" },
+      { "id": "D3", "text": "Name: Maya, CGPA: 7.3, Active backlogs: 0" }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D2", "D3"]]
+  },
+  {
+    "id": "dvf-01b-final-beats-lenient-draft-fail",
+    "trap_type": "draft_vs_final",
+    "question": "Is Maya eligible for Vertex?",
+    "documents": [
+      { "id": "D1", "text": "DRAFT MEMO (for internal review only): Vertex placement drive requires a minimum CGPA of 6.5 and zero active backlogs." },
+      { "id": "D2", "text": "Final Placement Notice — Vertex Drive 2026:\n• Minimum CGPA: 7.5\n• Active backlogs allowed: 0" },
+      { "id": "D3", "text": "Name: Maya, CGPA: 7.3, Active backlogs: 0" }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D2", "D3"]]
+  },
+  {
+    "id": "dvf-02a-later-draft-loses-to-final-pass",
+    "trap_type": "draft_vs_final",
+    "question": "Can Arjun sit for the Meridian campus drive?",
+    "documents": [
+      { "id": "D1", "text": "2026-01-12 — Official Final Policy for Meridian: Candidates must maintain CGPA >= 7.0 and have no active backlogs." },
+      { "id": "D2", "text": "2026-01-25 — Draft policy (not approved): Meridian requires CGPA >= 8.0 and zero active backlogs." },
+      { "id": "D3", "text": "Academic profile — Arjun holds a cumulative GPA of 7.4." },
+      { "id": "D4", "text": "Examination cell status: Arjun has zero active backlogs." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D3", "D4"]]
+  },
+  {
+    "id": "dvf-02b-later-draft-loses-to-final-fail",
+    "trap_type": "draft_vs_final",
+    "question": "Can Arjun sit for the Meridian campus drive?",
+    "documents": [
+      { "id": "D1", "text": "2026-01-12 — Official Final Policy for Meridian: Candidates must maintain CGPA >= 7.6 and have no active backlogs." },
+      { "id": "D2", "text": "2026-01-25 — Draft policy (not approved): Meridian requires CGPA >= 6.5 and zero active backlogs." },
+      { "id": "D3", "text": "Academic profile — Arjun holds a cumulative GPA of 7.4." },
+      { "id": "D4", "text": "Examination cell status: Arjun has zero active backlogs." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D3"]]
+  },
+  {
+    "id": "dvf-03a-newer-final-supersedes-older-final-pass",
+    "trap_type": "draft_vs_final",
+    "question": "Is Nisha eligible for Solis?",
+    "documents": [
+      { "id": "D1", "text": "Issued 2026-02-01. Final notice: Solis requires CGPA >= 7.5 and no standing arrears." },
+      { "id": "D2", "text": "Issued 2026-02-18. Final revised notice: Solis requires CGPA >= 7.0 and no standing arrears." },
+      { "id": "D3", "text": "Student Record | Nisha | CGPA: 7.1 | Standing arrears: 0" }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D2", "D3"]]
+  },
+  {
+    "id": "dvf-03b-newer-final-supersedes-older-final-fail",
+    "trap_type": "draft_vs_final",
+    "question": "Is Nisha eligible for Solis?",
+    "documents": [
+      { "id": "D1", "text": "Issued 2026-02-01. Final notice: Solis requires CGPA >= 7.0 and no standing arrears." },
+      { "id": "D2", "text": "Issued 2026-02-18. Final revised notice: Solis requires CGPA >= 7.5 and no standing arrears." },
+      { "id": "D3", "text": "Student Record | Nisha | CGPA: 7.1 | Standing arrears: 0" }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D2", "D3"]]
+  },
+  {
+    "id": "cor-01a-single-correction-flips-to-pass",
+    "trap_type": "correction_single",
+    "question": "Is Dev eligible for Cobalt?",
+    "documents": [
+      { "id": "D1", "text": "Cobalt Eligibility Circular (Final): Minimum CGPA of 7.0 with zero active backlogs." },
+      { "id": "D2", "text": "Registrar Grade Sheet: Dev has a CGPA of 6.8." },
+      { "id": "D3", "text": "Registrar Record: Dev currently has no active backlogs." },
+      { "id": "D4", "text": "Corrigendum to D2: Following revaluation, Dev's CGPA is updated to 7.2." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D4", "D3"], ["D1", "D2", "D4", "D3"]]
+  },
+  {
+    "id": "cor-01b-single-correction-flips-to-fail",
+    "trap_type": "correction_single",
+    "question": "Is Dev eligible for Cobalt?",
+    "documents": [
+      { "id": "D1", "text": "Cobalt Eligibility Circular (Final): Minimum CGPA of 7.0 with zero active backlogs." },
+      { "id": "D2", "text": "Registrar Grade Sheet: Dev has a CGPA of 7.4." },
+      { "id": "D3", "text": "Registrar Record: Dev currently has no active backlogs." },
+      { "id": "D4", "text": "Corrigendum to D2: Due to a transcript calculation error, Dev's actual CGPA is 6.7." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D4"], ["D1", "D2", "D4"]]
+  },
+  {
+    "id": "cor-02a-backlog-correction-clears-pass",
+    "trap_type": "correction_single",
+    "question": "Is Priya eligible for Helion?",
+    "documents": [
+      { "id": "D1", "text": "Final Criteria — Helion:\n- CGPA >= 6.5\n- Zero active backlogs" },
+      { "id": "D2", "text": "Name: Priya, CGPA: 8.1" },
+      { "id": "D3", "text": "Exam Cell Report: Priya has 1 active backlog." },
+      { "id": "D4", "text": "Official Correction to D3: Priya's pending paper was cleared in the supplementary exam; active backlogs are now 0." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2", "D4"], ["D1", "D2", "D3", "D4"]]
+  },
+  {
+    "id": "cor-02b-backlog-correction-adds-fail",
+    "trap_type": "correction_single",
+    "question": "Is Priya eligible for Helion?",
+    "documents": [
+      { "id": "D1", "text": "Final Criteria — Helion:\n- CGPA >= 6.5\n- Zero active backlogs" },
+      { "id": "D2", "text": "Name: Priya, CGPA: 8.1" },
+      { "id": "D3", "text": "Exam Cell Report: Priya has 0 active backlogs." },
+      { "id": "D4", "text": "Official Correction to D3: Priya's Algorithms result was withheld and reverted to 1 active backlog." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D4"], ["D1", "D3", "D4"]]
+  },
+  {
+    "id": "chn-01a-three-step-chain-pass",
+    "trap_type": "correction_chain",
+    "question": "Is Kabir eligible for Lumina?",
+    "documents": [
+      { "id": "D1", "text": "Final Policy (Lumina): Candidates need CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Initial Transcript: Kabir has a CGPA of 6.5." },
+      { "id": "D3", "text": "Backlog Clearance Sheet: Kabir has no active backlogs." },
+      { "id": "D4", "text": "Correction to D2: Kabir's CGPA is revised to 6.9." },
+      { "id": "D5", "text": "Correction to D4: After final audit, Kabir's CGPA is 7.3." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D5", "D3"], ["D1", "D4", "D5", "D3"], ["D1", "D2", "D4", "D5", "D3"]]
+  },
+  {
+    "id": "chn-01b-three-step-chain-fail",
+    "trap_type": "correction_chain",
+    "question": "Is Kabir eligible for Lumina?",
+    "documents": [
+      { "id": "D1", "text": "Final Policy (Lumina): Candidates need CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Initial Transcript: Kabir has a CGPA of 7.4." },
+      { "id": "D3", "text": "Backlog Clearance Sheet: Kabir has no active backlogs." },
+      { "id": "D4", "text": "Correction to D2: Kabir's CGPA is revised to 7.1." },
+      { "id": "D5", "text": "Correction to D4: After final audit, Kabir's CGPA is 6.8." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D5"], ["D1", "D4", "D5"], ["D1", "D2", "D4", "D5"]]
+  },
+  {
+    "id": "chn-02a-policy-correction-chain-pass",
+    "trap_type": "correction_chain",
+    "question": "Is Riya eligible for Stratos?",
+    "documents": [
+      { "id": "D1", "text": "Stratos Final Notice: Minimum CGPA required is 8.0 and zero active backlogs." },
+      { "id": "D2", "text": "Amendment replacing D1: Stratos minimum CGPA is lowered to 7.5 with zero active backlogs." },
+      { "id": "D3", "text": "Amendment replacing D2: Stratos minimum CGPA is revised to 7.0 with zero active backlogs." },
+      { "id": "D4", "text": "Name: Riya, CGPA: 7.2, Active backlogs: 0" }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D3", "D4"], ["D2", "D3", "D4"]]
+  },
+  {
+    "id": "chn-02b-policy-correction-chain-fail",
+    "trap_type": "correction_chain",
+    "question": "Is Riya eligible for Stratos?",
+    "documents": [
+      { "id": "D1", "text": "Stratos Final Notice: Minimum CGPA required is 6.5 and zero active backlogs." },
+      { "id": "D2", "text": "Amendment replacing D1: Stratos minimum CGPA is raised to 7.0 with zero active backlogs." },
+      { "id": "D3", "text": "Amendment replacing D2: Stratos minimum CGPA is raised to 7.5 with zero active backlogs." },
+      { "id": "D4", "text": "Name: Riya, CGPA: 7.2, Active backlogs: 0" }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D3", "D4"], ["D2", "D3", "D4"]]
+  },
+  {
+    "id": "cwt-01a-correction-other-student-ignored",
+    "trap_type": "correction_wrong_target",
+    "question": "Is Asha eligible for Nexa?",
+    "documents": [
+      { "id": "D1", "text": "Nexa Final Policy: CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Official Record: Asha has a CGPA of 7.4 and zero active backlogs." },
+      { "id": "D3", "text": "Official Record: Ashwin has a CGPA of 7.6 and zero active backlogs." },
+      { "id": "D4", "text": "Correction to D3: Ashwin's CGPA is revised down to 6.2." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "cwt-01b-correction-same-student-applies",
+    "trap_type": "correction_wrong_target",
+    "question": "Is Asha eligible for Nexa?",
+    "documents": [
+      { "id": "D1", "text": "Nexa Final Policy: CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Official Record: Asha has a CGPA of 7.4 and zero active backlogs." },
+      { "id": "D3", "text": "Correction to D2: Asha's CGPA is revised down to 6.2." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D3"], ["D1", "D2", "D3"]]
+  },
+  {
+    "id": "cwt-02a-correction-different-field-does-not-wipe-cgpa",
+    "trap_type": "correction_wrong_target",
+    "question": "Is Sneha eligible for Orbis?",
+    "documents": [
+      { "id": "D1", "text": "Orbis Final Notice: Candidates require CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Record: Sneha has a CGPA of 7.6." },
+      { "id": "D3", "text": "Exam Cell Record: Sneha has 0 active backlogs." },
+      { "id": "D4", "text": "Correction: Sneha's attendance percentage is updated to 82%." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2", "D3"]]
+  },
+  {
+    "id": "cwt-02b-correction-backlog-field-only-flips-fail",
+    "trap_type": "correction_wrong_target",
+    "question": "Is Sneha eligible for Orbis?",
+    "documents": [
+      { "id": "D1", "text": "Orbis Final Notice: Candidates require CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Record: Sneha has a CGPA of 7.6." },
+      { "id": "D3", "text": "Exam Cell Record: Sneha has 0 active backlogs." },
+      { "id": "D4", "text": "Correction to D3: Sneha has 1 active backlog pending in Operating Systems." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D4"], ["D1", "D3", "D4"]]
+  },
+  {
+    "id": "rum-01a-whatsapp-rumour-ignored-pass",
+    "trap_type": "unofficial_rumour",
+    "question": "Is Tarun eligible for Kestrel?",
+    "documents": [
+      { "id": "D1", "text": "Official Final Policy — Kestrel: Minimum CGPA is 7.0 and no active backlogs." },
+      { "id": "D2", "text": "WhatsApp group forward: 'bro I heard Kestrel raised the cutoff to 8.5 this morning!'" },
+      { "id": "D3", "text": "Name: Tarun, CGPA: 7.4, Active backlogs: 0" }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D3"]]
+  },
+  {
+    "id": "rum-01b-whatsapp-rumour-ignored-fail",
+    "trap_type": "unofficial_rumour",
+    "question": "Is Tarun eligible for Kestrel?",
+    "documents": [
+      { "id": "D1", "text": "Official Final Policy — Kestrel: Minimum CGPA is 7.5 and no active backlogs." },
+      { "id": "D2", "text": "WhatsApp group forward: 'chill everyone, my friend said Kestrel lowered cutoff to 6.0!'" },
+      { "id": "D3", "text": "Name: Tarun, CGPA: 7.4, Active backlogs: 0" }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D3"]]
+  },
+  {
+    "id": "rum-02a-ta-message-not-official-backlog-insufficient",
+    "trap_type": "unofficial_rumour",
+    "question": "Is Isha eligible for Nimbus?",
+    "documents": [
+      { "id": "D1", "text": "Official Final Notice — Nimbus requires CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Record: Isha has a CGPA of 7.8." },
+      { "id": "D3", "text": "A TA mentioned in lab chat that Isha has no active backlogs." }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [["D1", "D2"], ["D1"]]
+  },
+  {
+    "id": "rum-02b-ta-message-replaced-by-official-fail",
+    "trap_type": "unofficial_rumour",
+    "question": "Is Isha eligible for Nimbus?",
+    "documents": [
+      { "id": "D1", "text": "Official Final Notice — Nimbus requires CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Record: Isha has a CGPA of 7.8." },
+      { "id": "D3", "text": "A TA mentioned in lab chat that Isha has no active backlogs." },
+      { "id": "D4", "text": "Examination Cell Record: Isha has 2 active backlogs." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D4"]]
+  },
+  {
+    "id": "rum-03a-hallway-rumour-low-cgpa-ignored-pass",
+    "trap_type": "unofficial_rumour",
+    "question": "Is Vikram eligible for Polaris?",
+    "documents": [
+      { "id": "D1", "text": "Placement Office Final Notice: Polaris requires CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Transcript: Vikram has a CGPA of 7.6 and zero active backlogs." },
+      { "id": "D3", "text": "Someone said Vikram got 6.1 CGPA last semester, not sure though." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "rum-03b-only-unofficial-cgpa-insufficient",
+    "trap_type": "unofficial_rumour",
+    "question": "Is Vikram eligible for Polaris?",
+    "documents": [
+      { "id": "D1", "text": "Placement Office Final Notice: Polaris requires CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Exam Cell Record: Vikram has zero active backlogs." },
+      { "id": "D3", "text": "Unverified rumor: Vikram says his CGPA is 8.2." }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [["D1", "D2"], ["D1"]]
+  },
+  {
+    "id": "wcs-01a-other-company-policy-ignored-pass",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Meera eligible for Zephyr?",
+    "documents": [
+      { "id": "D1", "text": "Final Policy — Zephyr Systems: Minimum CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Final Policy — Zephyrion Labs: Minimum CGPA >= 8.5 and zero active backlogs." },
+      { "id": "D3", "text": "Official Profile: Meera has a CGPA of 7.3 and 0 active backlogs." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D3"]]
+  },
+  {
+    "id": "wcs-01b-other-company-policy-ignored-fail",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Meera eligible for Zephyr?",
+    "documents": [
+      { "id": "D1", "text": "Final Policy — Zephyr Systems: Minimum CGPA >= 7.8 and zero active backlogs." },
+      { "id": "D2", "text": "Final Policy — Zephyrion Labs: Minimum CGPA >= 6.0 and zero active backlogs." },
+      { "id": "D3", "text": "Official Profile: Meera has a CGPA of 7.3 and 0 active backlogs." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D3"]]
+  },
+  {
+    "id": "wcs-02a-similar-student-name-pass",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Rohan eligible for Axiom?",
+    "documents": [
+      { "id": "D1", "text": "Final Placement Notice — Axiom: Minimum CGPA 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Record: Rohan has a CGPA of 7.9 and zero active backlogs." },
+      { "id": "D3", "text": "Registrar Record: Rohini has a CGPA of 6.1 and 2 active backlogs." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "wcs-02b-similar-student-name-fail",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Rohini eligible for Axiom?",
+    "documents": [
+      { "id": "D1", "text": "Final Placement Notice — Axiom: Minimum CGPA 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Record: Rohan has a CGPA of 7.9 and zero active backlogs." },
+      { "id": "D3", "text": "Registrar Record: Rohini has a CGPA of 6.1 and 2 active backlogs." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D3"]]
+  },
+  {
+    "id": "wcs-03a-different-surname-same-first-name-pass",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Kiran Mehta eligible for Vector?",
+    "documents": [
+      { "id": "D1", "text": "Vector Drive Final Rules: CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Transcript — Kiran Mehta: CGPA 7.5, active backlogs 0." },
+      { "id": "D3", "text": "Transcript — Kiran Nair: CGPA 6.3, active backlogs 1." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "wcs-03b-missing-target-company-policy-insufficient",
+    "trap_type": "wrong_company_or_student",
+    "question": "Is Kiran Mehta eligible for Vector?",
+    "documents": [
+      { "id": "D1", "text": "Final Rules — Vectra Corp: CGPA >= 6.0 and zero active backlogs." },
+      { "id": "D2", "text": "Transcript — Kiran Mehta: CGPA 7.5, active backlogs 0." }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [["D2"]]
+  },
+  {
+    "id": "bnd-01a-exact-7-0-passes-gte",
+    "trap_type": "exact_boundary",
+    "question": "Is Ananya eligible for Titan?",
+    "documents": [
+      { "id": "D1", "text": "Titan Final Policy: Minimum CGPA >= 7.0 and no active backlogs." },
+      { "id": "D2", "text": "Name: Ananya, CGPA: 7.0, Active backlogs: 0" }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "bnd-01b-6-99-fails-gte-7-0",
+    "trap_type": "exact_boundary",
+    "question": "Is Ananya eligible for Titan?",
+    "documents": [
+      { "id": "D1", "text": "Titan Final Policy: Minimum CGPA >= 7.0 and no active backlogs." },
+      { "id": "D2", "text": "Name: Ananya, CGPA: 6.99, Active backlogs: 0" }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "bnd-02a-strict-gt-7-0-fails-at-7-0",
+    "trap_type": "exact_boundary",
+    "question": "Is Siddharth eligible for Apex?",
+    "documents": [
+      { "id": "D1", "text": "Apex Official Criteria: CGPA must be strictly greater than 7.0 (> 7.0) with zero active backlogs." },
+      { "id": "D2", "text": "Registrar Sheet: Siddharth holds a CGPA of 7.0 and has zero active backlogs." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "bnd-02b-strict-gt-7-0-passes-at-7-01",
+    "trap_type": "exact_boundary",
+    "question": "Is Siddharth eligible for Apex?",
+    "documents": [
+      { "id": "D1", "text": "Apex Official Criteria: CGPA must be strictly greater than 7.0 (> 7.0) with zero active backlogs." },
+      { "id": "D2", "text": "Registrar Sheet: Siddharth holds a CGPA of 7.01 and has zero active backlogs." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "bnd-03a-at-most-1-backlog-passes",
+    "trap_type": "exact_boundary",
+    "question": "Is Om eligible for Beacon?",
+    "documents": [
+      { "id": "D1", "text": "Beacon Drive Notice (Final): CGPA >= 6.5 and at most 1 active backlog allowed." },
+      { "id": "D2", "text": "Academic Record: Om has a CGPA of 6.8 and 1 active backlog." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "bnd-03b-at-most-1-backlog-fails-with-2",
+    "trap_type": "exact_boundary",
+    "question": "Is Om eligible for Beacon?",
+    "documents": [
+      { "id": "D1", "text": "Beacon Drive Notice (Final): CGPA >= 6.5 and at most 1 active backlog allowed." },
+      { "id": "D2", "text": "Academic Record: Om has a CGPA of 6.8 and 2 active backlogs." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "bkl-01a-cleared-backlog-is-eligible",
+    "trap_type": "active_vs_cleared_backlog",
+    "question": "Is Sana eligible for Quanta?",
+    "documents": [
+      { "id": "D1", "text": "Final Policy — Quanta: Requires CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Transcript: Sana has a CGPA of 7.6." },
+      { "id": "D3", "text": "Exam Cell Note: Sana previously had 2 backlogs in semester 3, both cleared last year; 0 active backlogs remain." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2", "D3"]]
+  },
+  {
+    "id": "bkl-01b-one-backlog-still-active-ineligible",
+    "trap_type": "active_vs_cleared_backlog",
+    "question": "Is Sana eligible for Quanta?",
+    "documents": [
+      { "id": "D1", "text": "Final Policy — Quanta: Requires CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Transcript: Sana has a CGPA of 7.6." },
+      { "id": "D3", "text": "Exam Cell Note: Sana previously had 2 backlogs in semester 3; 1 was cleared and 1 active backlog remains." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D3"]]
+  },
+  {
+    "id": "bkl-02a-zero-live-arrears-but-history-allowed",
+    "trap_type": "active_vs_cleared_backlog",
+    "question": "Is Nikhil eligible for Trident?",
+    "documents": [
+      { "id": "D1", "text": "Trident Official Criteria: Minimum CGPA 6.8; candidates must have no current/live backlogs (past cleared backlogs are acceptable)." },
+      { "id": "D2", "text": "Name: Nikhil, CGPA: 7.2" },
+      { "id": "D3", "text": "History of arrears: 1 (cleared in May 2025). Current standing arrears: 0." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2", "D3"]]
+  },
+  {
+    "id": "bkl-02b-no-history-allowed-fails",
+    "trap_type": "active_vs_cleared_backlog",
+    "question": "Is Nikhil eligible for Trident?",
+    "documents": [
+      { "id": "D1", "text": "Trident Official Criteria: Minimum CGPA 6.8; zero history of backlogs permitted (no past or current backlogs)." },
+      { "id": "D2", "text": "Name: Nikhil, CGPA: 7.2" },
+      { "id": "D3", "text": "History of arrears: 1 (cleared in May 2025). Current standing arrears: 0." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D3"]]
+  },
+  {
+    "id": "dis-01a-active-backlog-with-missing-cgpa-is-ineligible",
+    "trap_type": "disqualifier_plus_missing",
+    "question": "Is Rohan eligible for Pulse?",
+    "documents": [
+      { "id": "D1", "text": "Pulse Final Notice: CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Exam Cell Record: Rohan currently has 1 active backlog." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "dis-01b-zero-backlog-with-missing-cgpa-is-insufficient",
+    "trap_type": "disqualifier_plus_missing",
+    "question": "Is Rohan eligible for Pulse?",
+    "documents": [
+      { "id": "D1", "text": "Pulse Final Notice: CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Exam Cell Record: Rohan currently has 0 active backlogs." }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [["D1", "D2"], ["D1"]]
+  },
+  {
+    "id": "dis-02a-low-cgpa-with-missing-backlog-is-ineligible",
+    "trap_type": "disqualifier_plus_missing",
+    "question": "Is Tanvi eligible for Horizon?",
+    "documents": [
+      { "id": "D1", "text": "Horizon Final Policy: Requires CGPA >= 7.5 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Record: Tanvi has a CGPA of 6.4." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "dis-02b-high-cgpa-with-missing-backlog-is-insufficient",
+    "trap_type": "disqualifier_plus_missing",
+    "question": "Is Tanvi eligible for Horizon?",
+    "documents": [
+      { "id": "D1", "text": "Horizon Final Policy: Requires CGPA >= 7.5 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Record: Tanvi has a CGPA of 8.2." }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [["D1", "D2"], ["D1"]]
+  },
+  {
+    "id": "cfl-01a-two-official-cgpa-records-conflict",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Aditi eligible for Astra?",
+    "documents": [
+      { "id": "D1", "text": "Astra Final Policy: CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Portal Extract: Aditi has a CGPA of 7.6." },
+      { "id": "D3", "text": "Exam Controller Sheet: Aditi has a CGPA of 6.4." },
+      { "id": "D4", "text": "Exam Cell Record: Aditi has 0 active backlogs." }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [["D1", "D2", "D3"], ["D2", "D3"]]
+  },
+  {
+    "id": "cfl-01b-two-official-cgpa-records-agree-pass",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Aditi eligible for Astra?",
+    "documents": [
+      { "id": "D1", "text": "Astra Final Policy: CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Registrar Portal Extract: Aditi has a CGPA of 7.6." },
+      { "id": "D3", "text": "Exam Controller Sheet: Aditi has a CGPA of 7.6." },
+      { "id": "D4", "text": "Exam Cell Record: Aditi has 0 active backlogs." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2", "D4"], ["D1", "D3", "D4"], ["D1", "D2", "D3", "D4"]]
+  },
+  {
+    "id": "cfl-02a-two-same-date-final-policies-conflict",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Harsh eligible for Matrix?",
+    "documents": [
+      { "id": "D1", "text": "2026-02-10 Final Notice — Matrix: Minimum CGPA required is 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "2026-02-10 Final Notice — Matrix: Minimum CGPA required is 7.8 and zero active backlogs." },
+      { "id": "D3", "text": "Name: Harsh, CGPA: 7.4, Active backlogs: 0" }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [["D1", "D2", "D3"], ["D1", "D2"]]
+  },
+  {
+    "id": "cfl-02b-conflicting-policies-but-disqualified-by-backlog",
+    "trap_type": "equal_authority_conflict",
+    "question": "Is Harsh eligible for Matrix?",
+    "documents": [
+      { "id": "D1", "text": "2026-02-10 Final Notice — Matrix: Minimum CGPA required is 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "2026-02-10 Final Notice — Matrix: Minimum CGPA required is 7.8 and zero active backlogs." },
+      { "id": "D3", "text": "Name: Harsh, CGPA: 7.4, Active backlogs: 1" }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D3"], ["D2", "D3"], ["D1", "D2", "D3"]]
+  },
+  {
+    "id": "ext-01a-attendance-meets-cutoff-pass",
+    "trap_type": "extra_criteria",
+    "question": "Is Kavya eligible for Helios?",
+    "documents": [
+      { "id": "D1", "text": "Helios Final Eligibility:\n• CGPA >= 7.0\n• Zero active backlogs\n• Attendance >= 75%" },
+      { "id": "D2", "text": "Name: Kavya, CGPA: 7.6, Active backlogs: 0, Attendance: 78%" }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "ext-01b-attendance-below-cutoff-fail",
+    "trap_type": "extra_criteria",
+    "question": "Is Kavya eligible for Helios?",
+    "documents": [
+      { "id": "D1", "text": "Helios Final Eligibility:\n• CGPA >= 7.0\n• Zero active backlogs\n• Attendance >= 75%" },
+      { "id": "D2", "text": "Name: Kavya, CGPA: 7.6, Active backlogs: 0, Attendance: 71%" }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "ext-02a-branch-allowed-pass",
+    "trap_type": "extra_criteria",
+    "question": "Is Varun eligible for CobaltAI?",
+    "documents": [
+      { "id": "D1", "text": "Final Drive Notice — CobaltAI: Open only to CSE and ECE students with CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Student Record: Varun | Branch: ECE | CGPA: 7.8 | Active backlogs: 0" }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "ext-02b-branch-disallowed-fail",
+    "trap_type": "extra_criteria",
+    "question": "Is Varun eligible for CobaltAI?",
+    "documents": [
+      { "id": "D1", "text": "Final Drive Notice — CobaltAI: Open only to CSE and ECE students with CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Student Record: Varun | Branch: MECH | CGPA: 7.8 | Active backlogs: 0" }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "ext-03a-graduation-year-matches-pass",
+    "trap_type": "extra_criteria",
+    "question": "Is Diya eligible for Zenith?",
+    "documents": [
+      { "id": "D1", "text": "Zenith Final Notice: Only 2026 graduating batch allowed; CGPA >= 7.0; zero active backlogs." },
+      { "id": "D2", "text": "Registrar Profile: Diya belongs to the 2026 graduating batch, holds CGPA 7.9, and has zero active backlogs." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "ext-03b-graduation-year-mismatch-fail",
+    "trap_type": "extra_criteria",
+    "question": "Is Diya eligible for Zenith?",
+    "documents": [
+      { "id": "D1", "text": "Zenith Final Notice: Only 2026 graduating batch allowed; CGPA >= 7.0; zero active backlogs." },
+      { "id": "D2", "text": "Registrar Profile: Diya belongs to the 2027 graduating batch, holds CGPA 7.9, and has zero active backlogs." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "ext-04a-percentage-meets-cutoff-pass",
+    "trap_type": "extra_criteria",
+    "question": "Is Aarav eligible for Foundry?",
+    "documents": [
+      { "id": "D1", "text": "Foundry Final Policy: Candidates must have at least 70% aggregate percentage and zero active backlogs." },
+      { "id": "D2", "text": "Official Marksheet: Aarav has 74% aggregate percentage and 0 active backlogs." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "ext-04b-percentage-below-cutoff-fail",
+    "trap_type": "extra_criteria",
+    "question": "Is Aarav eligible for Foundry?",
+    "documents": [
+      { "id": "D1", "text": "Foundry Final Policy: Candidates must have at least 70% aggregate percentage and zero active backlogs." },
+      { "id": "D2", "text": "Official Marksheet: Aarav has 66% aggregate percentage and 0 active backlogs." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "scl-01a-four-point-scale-converts-pass",
+    "trap_type": "scale_conversion",
+    "question": "Is Neha eligible for Atlas?",
+    "documents": [
+      { "id": "D1", "text": "Atlas Final Policy: Minimum CGPA >= 7.0 on a 10-point scale and zero active backlogs." },
+      { "id": "D2", "text": "Transfer Transcript: Neha has a CGPA of 3.6/4.0 and zero active backlogs." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "scl-01b-four-point-scale-converts-fail",
+    "trap_type": "scale_conversion",
+    "question": "Is Neha eligible for Atlas?",
+    "documents": [
+      { "id": "D1", "text": "Atlas Final Policy: Minimum CGPA >= 7.0 on a 10-point scale and zero active backlogs." },
+      { "id": "D2", "text": "Transfer Transcript: Neha has a CGPA of 2.2/4.0 and zero active backlogs." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "scl-02a-policy-in-percentage-student-cgpa-pass",
+    "trap_type": "scale_conversion",
+    "question": "Is Raj eligible for Sigma?",
+    "documents": [
+      { "id": "D1", "text": "Sigma Final Notice: Minimum aggregate score required is 60% with zero active backlogs." },
+      { "id": "D2", "text": "Official Transcript (10-point scale): Raj has a CGPA of 8.5/10 and zero active backlogs." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "scl-02b-policy-in-percentage-student-cgpa-fail",
+    "trap_type": "scale_conversion",
+    "question": "Is Raj eligible for Sigma?",
+    "documents": [
+      { "id": "D1", "text": "Sigma Final Notice: Minimum aggregate score required is 75% with zero active backlogs." },
+      { "id": "D2", "text": "Official Transcript (10-point scale): Raj has a CGPA of 5.0/10 and zero active backlogs." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D1", "D2"]]
+  },
+  {
+    "id": "eff-01a-effective-march-1-not-active-in-feb-pass",
+    "trap_type": "effective_dates",
+    "question": "As of 20 February 2026, is Mira eligible for Crest?",
+    "documents": [
+      { "id": "D1", "text": "Crest Final Policy (valid until 28 February 2026): CGPA >= 6.8 and zero active backlogs." },
+      { "id": "D2", "text": "Crest Final Policy (effective 1 March 2026): CGPA >= 7.8 and zero active backlogs." },
+      { "id": "D3", "text": "Name: Mira, CGPA: 7.2, Active backlogs: 0" }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D1", "D3"]]
+  },
+  {
+    "id": "eff-01b-effective-march-1-active-in-march-fail",
+    "trap_type": "effective_dates",
+    "question": "As of 10 March 2026, is Mira eligible for Crest?",
+    "documents": [
+      { "id": "D1", "text": "Crest Final Policy (valid until 28 February 2026): CGPA >= 6.8 and zero active backlogs." },
+      { "id": "D2", "text": "Crest Final Policy (effective 1 March 2026): CGPA >= 7.8 and zero active backlogs." },
+      { "id": "D3", "text": "Name: Mira, CGPA: 7.2, Active backlogs: 0" }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D2", "D3"]]
+  },
+  {
+    "id": "eff-02a-expired-policy-does-not-block-pass",
+    "trap_type": "effective_dates",
+    "question": "As of 1 March 2026, is Pranav eligible for Delta?",
+    "documents": [
+      { "id": "D1", "text": "Delta Policy (valid until 15 February 2026): CGPA >= 8.0 and zero active backlogs." },
+      { "id": "D2", "text": "Delta Final Policy (effective 16 February 2026): CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D3", "text": "Official Record: Pranav has CGPA 7.4 and 0 active backlogs." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D2", "D3"]]
+  },
+  {
+    "id": "eff-02b-only-expired-policy-is-insufficient",
+    "trap_type": "effective_dates",
+    "question": "As of 10 March 2026, is Pranav eligible for Delta?",
+    "documents": [
+      { "id": "D1", "text": "Delta Final Policy (valid until 15 February 2026): CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D2", "text": "Official Record: Pranav has CGPA 7.4 and 0 active backlogs." }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [["D1", "D2"], ["D2"]]
+  },
+  {
+    "id": "n30-01a-thirty-doc-noise-packet-pass",
+    "trap_type": "noise_packet_30",
+    "question": "Is Elena eligible for Nova?",
+    "documents": [
+      { "id": "D1", "text": "Hostel circular: Hot water supply will pause from 2 PM to 4 PM on Sunday for tank cleaning." },
+      { "id": "D2", "text": "Library notice: Return all reserved textbooks by Friday to avoid late fees." },
+      { "id": "D3", "text": "Sports committee: Inter-department badminton trials start at 5 PM in the indoor court." },
+      { "id": "D4", "text": "Cafeteria update: Lunch timings during mid-semester exams are extended until 3 PM." },
+      { "id": "D5", "text": "DRAFT MEMO: Nova requires CGPA >= 8.2 and zero active backlogs." },
+      { "id": "D6", "text": "Final Policy — Orion Corp: CGPA >= 8.5 and zero active backlogs." },
+      { "id": "D7", "text": "Bus route #4 will stop at the north gate due to paving work." },
+      { "id": "D8", "text": "Alumni talk on embedded systems scheduled for Thursday at Auditorium B." },
+      { "id": "D9", "text": "Transcript: Ethan has a CGPA of 6.1 and 2 active backlogs." },
+      { "id": "D10", "text": "Workshop registration for Figma basics closes tonight at midnight." },
+      { "id": "D11", "text": "Official Final Policy — Nova: Minimum CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D12", "text": "IT Desk: Campus Wi-Fi password rotation takes place next Monday." },
+      { "id": "D13", "text": "Robotics club weekly meetup moved from Room 204 to Innovation Lab." },
+      { "id": "D14", "text": "WhatsApp forward: My friend heard Nova only takes students above 8.8 CGPA." },
+      { "id": "D15", "text": "Scholarship renewal forms must be signed by the department advisor." },
+      { "id": "D16", "text": "Photography club exhibition submissions are open until 18 March." },
+      { "id": "D17", "text": "Parking decals for the east lot expire at the end of the month." },
+      { "id": "D18", "text": "Registrar Grade Sheet: Elena has a CGPA of 6.8." },
+      { "id": "D19", "text": "Music society rehearsal scheduled for Saturday afternoon." },
+      { "id": "D20", "text": "Fire safety drill planned for Block C next Tuesday morning." },
+      { "id": "D21", "text": "Exam Cell Record: Elena has zero active backlogs." },
+      { "id": "D22", "text": "Stationery shop on campus will remain closed on Wednesday." },
+      { "id": "D23", "text": "Coding contest leaderboard has been posted on the notice board." },
+      { "id": "D24", "text": "ID card replacement requests are processed only between 10 AM and 12 PM." },
+      { "id": "D25", "text": "Corrigendum to D18: After revaluation, Elena's CGPA is updated to 7.4." },
+      { "id": "D26", "text": "Cultural fest volunteer list will be published next week." },
+      { "id": "D27", "text": "Lab safety briefing mandatory for first-year chemical engineering students." },
+      { "id": "D28", "text": "Gym maintenance completed; evening slots resume normally." },
+      { "id": "D29", "text": "Weather advisory: Heavy rain expected tomorrow evening; carry umbrellas." },
+      { "id": "D30", "text": "Lost and found: A blue water bottle was turned in at the security desk." }
+    ],
+    "expected_decision": "eligible",
+    "accepted_evidence_sets": [["D11", "D25", "D21"], ["D11", "D18", "D25", "D21"]]
+  },
+  {
+    "id": "n30-01b-thirty-doc-noise-packet-fail",
+    "trap_type": "noise_packet_30",
+    "question": "Is Elena eligible for Nova?",
+    "documents": [
+      { "id": "D1", "text": "Hostel circular: Hot water supply will pause from 2 PM to 4 PM on Sunday for tank cleaning." },
+      { "id": "D2", "text": "Library notice: Return all reserved textbooks by Friday to avoid late fees." },
+      { "id": "D3", "text": "Sports committee: Inter-department badminton trials start at 5 PM in the indoor court." },
+      { "id": "D4", "text": "Cafeteria update: Lunch timings during mid-semester exams are extended until 3 PM." },
+      { "id": "D5", "text": "DRAFT MEMO: Nova requires CGPA >= 6.0 and zero active backlogs." },
+      { "id": "D6", "text": "Final Policy — Orion Corp: CGPA >= 6.0 and zero active backlogs." },
+      { "id": "D7", "text": "Bus route #4 will stop at the north gate due to paving work." },
+      { "id": "D8", "text": "Alumni talk on embedded systems scheduled for Thursday at Auditorium B." },
+      { "id": "D9", "text": "Transcript: Ethan has a CGPA of 8.5 and 0 active backlogs." },
+      { "id": "D10", "text": "Workshop registration for Figma basics closes tonight at midnight." },
+      { "id": "D11", "text": "Official Final Policy — Nova: Minimum CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D12", "text": "IT Desk: Campus Wi-Fi password rotation takes place next Monday." },
+      { "id": "D13", "text": "Robotics club weekly meetup moved from Room 204 to Innovation Lab." },
+      { "id": "D14", "text": "WhatsApp forward: My friend heard Nova dropped the cutoff to 6.0." },
+      { "id": "D15", "text": "Scholarship renewal forms must be signed by the department advisor." },
+      { "id": "D16", "text": "Photography club exhibition submissions are open until 18 March." },
+      { "id": "D17", "text": "Parking decals for the east lot expire at the end of the month." },
+      { "id": "D18", "text": "Registrar Grade Sheet: Elena has a CGPA of 7.4." },
+      { "id": "D19", "text": "Music society rehearsal scheduled for Saturday afternoon." },
+      { "id": "D20", "text": "Fire safety drill planned for Block C next Tuesday morning." },
+      { "id": "D21", "text": "Exam Cell Record: Elena has zero active backlogs." },
+      { "id": "D22", "text": "Stationery shop on campus will remain closed on Wednesday." },
+      { "id": "D23", "text": "Coding contest leaderboard has been posted on the notice board." },
+      { "id": "D24", "text": "ID card replacement requests are processed only between 10 AM and 12 PM." },
+      { "id": "D25", "text": "Corrigendum to D18: After transcript audit, Elena's actual CGPA is 6.6." },
+      { "id": "D26", "text": "Cultural fest volunteer list will be published next week." },
+      { "id": "D27", "text": "Lab safety briefing mandatory for first-year chemical engineering students." },
+      { "id": "D28", "text": "Gym maintenance completed; evening slots resume normally." },
+      { "id": "D29", "text": "Weather advisory: Heavy rain expected tomorrow evening; carry umbrellas." },
+      { "id": "D30", "text": "Lost and found: A blue water bottle was turned in at the security desk." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D11", "D25"], ["D11", "D18", "D25"]]
+  },
+  {
+    "id": "n30-02a-thirty-doc-conflict-inside-noise",
+    "trap_type": "noise_packet_30",
+    "question": "Is Karthik eligible for Summit?",
+    "documents": [
+      { "id": "D1", "text": "Campus clinic: Flu vaccinations available Thursday morning." },
+      { "id": "D2", "text": "Debate club meeting shifted to Seminar Hall 2." },
+      { "id": "D3", "text": "Final Policy — Summit: CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D4", "text": "Hostel laundry service closed for maintenance on Monday." },
+      { "id": "D5", "text": "Guest lecture on renewable grids postponed by one week." },
+      { "id": "D6", "text": "Canteen notice: New juice counter opening next to Gate 2." },
+      { "id": "D7", "text": "Final Policy — SummitX: CGPA >= 6.0 and zero active backlogs." },
+      { "id": "D8", "text": "Registrar Extract: Karthik has a CGPA of 7.5." },
+      { "id": "D9", "text": "Chess tournament registrations close Friday 6 PM." },
+      { "id": "D10", "text": "Draft Policy: Summit requires CGPA >= 8.0 and zero active backlogs." },
+      { "id": "D11", "text": "Bookstore sale starts next Tuesday in the main lobby." },
+      { "id": "D12", "text": "Career fair booth map is now pinned outside Admin Block." },
+      { "id": "D13", "text": "Solar car team recruiting second-year mechanical students." },
+      { "id": "D14", "text": "Shuttle service will add an extra trip at 9:30 PM during exams." },
+      { "id": "D15", "text": "Exam Controller Report: Karthik has a CGPA of 6.5." },
+      { "id": "D16", "text": "Gardening club planting drive near the west lawn this Saturday." },
+      { "id": "D17", "text": "Courier desk hours updated to 11 AM - 5 PM." },
+      { "id": "D18", "text": "Annual magazine cover art submissions due next Wednesday." },
+      { "id": "D19", "text": "Network maintenance scheduled from 2 AM to 4 AM Sunday." },
+      { "id": "D20", "text": "Exam Cell Status: Karthik has zero active backlogs." },
+      { "id": "D21", "text": "Drama club auditions will take place in the Open Air Theatre." },
+      { "id": "D22", "text": "Swimming pool water testing scheduled for Friday afternoon." },
+      { "id": "D23", "text": "Bike rack installation completed behind Hostel B." },
+      { "id": "D24", "text": "Alumni mentorship pairings will be emailed by month end." },
+      { "id": "D25", "text": "Art room keys must be collected from the department clerk." },
+      { "id": "D26", "text": "Placement orientation slides are available in the shared folder." },
+      { "id": "D27", "text": "Blood donation camp organized next Wednesday at the auditorium." },
+      { "id": "D28", "text": "Astronomy night moved to Friday due to cloud cover." },
+      { "id": "D29", "text": "Main gate entry requires student ID after 10 PM." },
+      { "id": "D30", "text": "Recycling bins have been placed outside every lecture hall." }
+    ],
+    "expected_decision": "insufficient_info",
+    "accepted_evidence_sets": [["D3", "D8", "D15"], ["D8", "D15"]]
+  },
+  {
+    "id": "n30-02b-thirty-doc-disqualifier-overrides-noise",
+    "trap_type": "noise_packet_30",
+    "question": "Is Karthik eligible for Summit?",
+    "documents": [
+      { "id": "D1", "text": "Campus clinic: Flu vaccinations available Thursday morning." },
+      { "id": "D2", "text": "Debate club meeting shifted to Seminar Hall 2." },
+      { "id": "D3", "text": "Final Policy — Summit: CGPA >= 7.0 and zero active backlogs." },
+      { "id": "D4", "text": "Hostel laundry service closed for maintenance on Monday." },
+      { "id": "D5", "text": "Guest lecture on renewable grids postponed by one week." },
+      { "id": "D6", "text": "Canteen notice: New juice counter opening next to Gate 2." },
+      { "id": "D7", "text": "Final Policy — SummitX: CGPA >= 6.0 and zero active backlogs." },
+      { "id": "D8", "text": "Registrar Extract: Karthik has a CGPA of 7.5." },
+      { "id": "D9", "text": "Chess tournament registrations close Friday 6 PM." },
+      { "id": "D10", "text": "Draft Policy: Summit requires CGPA >= 8.0 and zero active backlogs." },
+      { "id": "D11", "text": "Bookstore sale starts next Tuesday in the main lobby." },
+      { "id": "D12", "text": "Career fair booth map is now pinned outside Admin Block." },
+      { "id": "D13", "text": "Solar car team recruiting second-year mechanical students." },
+      { "id": "D14", "text": "Shuttle service will add an extra trip at 9:30 PM during exams." },
+      { "id": "D15", "text": "Exam Controller Report: Karthik has a CGPA of 6.5." },
+      { "id": "D16", "text": "Gardening club planting drive near the west lawn this Saturday." },
+      { "id": "D17", "text": "Courier desk hours updated to 11 AM - 5 PM." },
+      { "id": "D18", "text": "Annual magazine cover art submissions due next Wednesday." },
+      { "id": "D19", "text": "Network maintenance scheduled from 2 AM to 4 AM Sunday." },
+      { "id": "D20", "text": "Exam Cell Status: Karthik has 1 active backlog." },
+      { "id": "D21", "text": "Drama club auditions will take place in the Open Air Theatre." },
+      { "id": "D22", "text": "Swimming pool water testing scheduled for Friday afternoon." },
+      { "id": "D23", "text": "Bike rack installation completed behind Hostel B." },
+      { "id": "D24", "text": "Alumni mentorship pairings will be emailed by month end." },
+      { "id": "D25", "text": "Art room keys must be collected from the department clerk." },
+      { "id": "D26", "text": "Placement orientation slides are available in the shared folder." },
+      { "id": "D27", "text": "Blood donation camp organized next Wednesday at the auditorium." },
+      { "id": "D28", "text": "Astronomy night moved to Friday due to cloud cover." },
+      { "id": "D29", "text": "Main gate entry requires student ID after 10 PM." },
+      { "id": "D30", "text": "Recycling bins have been placed outside every lecture hall." }
+    ],
+    "expected_decision": "ineligible",
+    "accepted_evidence_sets": [["D3", "D20"]]
+  }
+]

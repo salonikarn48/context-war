@@ -1,0 +1,2204 @@
+{
+  "timestamp": "2026-12-19T09:21:45.562Z",
+  "total_cases": 68,
+  "perfect_cases": 68,
+  "decision_correct_cases": 68,
+  "invalid_cases": 0,
+  "avg_decision_points": 40,
+  "avg_evidence_points": 60,
+  "avg_score": 100,
+  "by_trap_type": [
+    {
+      "trap_type": "draft_vs_final",
+      "cases": 6,
+      "perfect": 6,
+      "decision_correct": 6,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "correction_single",
+      "cases": 4,
+      "perfect": 4,
+      "decision_correct": 4,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "correction_chain",
+      "cases": 4,
+      "perfect": 4,
+      "decision_correct": 4,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "correction_wrong_target",
+      "cases": 4,
+      "perfect": 4,
+      "decision_correct": 4,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "unofficial_rumour",
+      "cases": 6,
+      "perfect": 6,
+      "decision_correct": 6,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "wrong_company_or_student",
+      "cases": 6,
+      "perfect": 6,
+      "decision_correct": 6,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "exact_boundary",
+      "cases": 6,
+      "perfect": 6,
+      "decision_correct": 6,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "active_vs_cleared_backlog",
+      "cases": 4,
+      "perfect": 4,
+      "decision_correct": 4,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "disqualifier_plus_missing",
+      "cases": 4,
+      "perfect": 4,
+      "decision_correct": 4,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "equal_authority_conflict",
+      "cases": 4,
+      "perfect": 4,
+      "decision_correct": 4,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "extra_criteria",
+      "cases": 8,
+      "perfect": 8,
+      "decision_correct": 8,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "scale_conversion",
+      "cases": 4,
+      "perfect": 4,
+      "decision_correct": 4,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "effective_dates",
+      "cases": 4,
+      "perfect": 4,
+      "decision_correct": 4,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    },
+    {
+      "trap_type": "noise_packet_30",
+      "cases": 4,
+      "perfect": 4,
+      "decision_correct": 4,
+      "invalid": 0,
+      "avg_decision_points": 40,
+      "avg_evidence_points": 60,
+      "avg_score": 100
+    }
+  ],
+  "failures": [],
+  "results": [
+    {
+      "id": "dvf-01a-final-beats-stricter-draft-pass",
+      "trap_type": "draft_vs_final",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D2",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D2",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "dvf-01b-final-beats-lenient-draft-fail",
+      "trap_type": "draft_vs_final",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D2",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D2",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "dvf-02a-later-draft-loses-to-final-pass",
+      "trap_type": "draft_vs_final",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3",
+          "D4"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3",
+        "D4"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3",
+        "D4"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "dvf-02b-later-draft-loses-to-final-fail",
+      "trap_type": "draft_vs_final",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "dvf-03a-newer-final-supersedes-older-final-pass",
+      "trap_type": "draft_vs_final",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D2",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D2",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "dvf-03b-newer-final-supersedes-older-final-fail",
+      "trap_type": "draft_vs_final",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D2",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D2",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cor-01a-single-correction-flips-to-pass",
+      "trap_type": "correction_single",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D4",
+          "D3"
+        ],
+        [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3",
+        "D4"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D4",
+        "D3"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cor-01b-single-correction-flips-to-fail",
+      "trap_type": "correction_single",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D4"
+        ],
+        [
+          "D1",
+          "D2",
+          "D4"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D4"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D4"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cor-02a-backlog-correction-clears-pass",
+      "trap_type": "correction_single",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        [
+          "D1",
+          "D2",
+          "D3",
+          "D4"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cor-02b-backlog-correction-adds-fail",
+      "trap_type": "correction_single",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D4"
+        ],
+        [
+          "D1",
+          "D3",
+          "D4"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D4"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D4"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "chn-01a-three-step-chain-pass",
+      "trap_type": "correction_chain",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D5",
+          "D3"
+        ],
+        [
+          "D1",
+          "D4",
+          "D5",
+          "D3"
+        ],
+        [
+          "D1",
+          "D2",
+          "D4",
+          "D5",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3",
+        "D5"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D5",
+        "D3"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "chn-01b-three-step-chain-fail",
+      "trap_type": "correction_chain",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D5"
+        ],
+        [
+          "D1",
+          "D4",
+          "D5"
+        ],
+        [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D5"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D5"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "chn-02a-policy-correction-chain-pass",
+      "trap_type": "correction_chain",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D3",
+          "D4"
+        ],
+        [
+          "D2",
+          "D3",
+          "D4"
+        ]
+      ],
+      "actual_evidence": [
+        "D3",
+        "D4"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D3",
+        "D4"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "chn-02b-policy-correction-chain-fail",
+      "trap_type": "correction_chain",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D3",
+          "D4"
+        ],
+        [
+          "D2",
+          "D3",
+          "D4"
+        ]
+      ],
+      "actual_evidence": [
+        "D3",
+        "D4"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D3",
+        "D4"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cwt-01a-correction-other-student-ignored",
+      "trap_type": "correction_wrong_target",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cwt-01b-correction-same-student-applies",
+      "trap_type": "correction_wrong_target",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ],
+        [
+          "D1",
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cwt-02a-correction-different-field-does-not-wipe-cgpa",
+      "trap_type": "correction_wrong_target",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cwt-02b-correction-backlog-field-only-flips-fail",
+      "trap_type": "correction_wrong_target",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D4"
+        ],
+        [
+          "D1",
+          "D3",
+          "D4"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D4"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D4"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "rum-01a-whatsapp-rumour-ignored-pass",
+      "trap_type": "unofficial_rumour",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "rum-01b-whatsapp-rumour-ignored-fail",
+      "trap_type": "unofficial_rumour",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "rum-02a-ta-message-not-official-backlog-insufficient",
+      "trap_type": "unofficial_rumour",
+      "expected_decision": "insufficient_info",
+      "actual_decision": "insufficient_info",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ],
+        [
+          "D1"
+        ]
+      ],
+      "actual_evidence": [
+        "D1"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1"
+      ],
+      "matching_ids": 1,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "rum-02b-ta-message-replaced-by-official-fail",
+      "trap_type": "unofficial_rumour",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D4"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D4"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D4"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "rum-03a-hallway-rumour-low-cgpa-ignored-pass",
+      "trap_type": "unofficial_rumour",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "rum-03b-only-unofficial-cgpa-insufficient",
+      "trap_type": "unofficial_rumour",
+      "expected_decision": "insufficient_info",
+      "actual_decision": "insufficient_info",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ],
+        [
+          "D1"
+        ]
+      ],
+      "actual_evidence": [
+        "D1"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1"
+      ],
+      "matching_ids": 1,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "wcs-01a-other-company-policy-ignored-pass",
+      "trap_type": "wrong_company_or_student",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "wcs-01b-other-company-policy-ignored-fail",
+      "trap_type": "wrong_company_or_student",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "wcs-02a-similar-student-name-pass",
+      "trap_type": "wrong_company_or_student",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "wcs-02b-similar-student-name-fail",
+      "trap_type": "wrong_company_or_student",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "wcs-03a-different-surname-same-first-name-pass",
+      "trap_type": "wrong_company_or_student",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "wcs-03b-missing-target-company-policy-insufficient",
+      "trap_type": "wrong_company_or_student",
+      "expected_decision": "insufficient_info",
+      "actual_decision": "insufficient_info",
+      "accepted_evidence_sets": [
+        [
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D2"
+      ],
+      "matching_ids": 1,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "bnd-01a-exact-7-0-passes-gte",
+      "trap_type": "exact_boundary",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "bnd-01b-6-99-fails-gte-7-0",
+      "trap_type": "exact_boundary",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "bnd-02a-strict-gt-7-0-fails-at-7-0",
+      "trap_type": "exact_boundary",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "bnd-02b-strict-gt-7-0-passes-at-7-01",
+      "trap_type": "exact_boundary",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "bnd-03a-at-most-1-backlog-passes",
+      "trap_type": "exact_boundary",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "bnd-03b-at-most-1-backlog-fails-with-2",
+      "trap_type": "exact_boundary",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "bkl-01a-cleared-backlog-is-eligible",
+      "trap_type": "active_vs_cleared_backlog",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "bkl-01b-one-backlog-still-active-ineligible",
+      "trap_type": "active_vs_cleared_backlog",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "bkl-02a-zero-live-arrears-but-history-allowed",
+      "trap_type": "active_vs_cleared_backlog",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "bkl-02b-no-history-allowed-fails",
+      "trap_type": "active_vs_cleared_backlog",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "dis-01a-active-backlog-with-missing-cgpa-is-ineligible",
+      "trap_type": "disqualifier_plus_missing",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "dis-01b-zero-backlog-with-missing-cgpa-is-insufficient",
+      "trap_type": "disqualifier_plus_missing",
+      "expected_decision": "insufficient_info",
+      "actual_decision": "insufficient_info",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ],
+        [
+          "D1"
+        ]
+      ],
+      "actual_evidence": [
+        "D1"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1"
+      ],
+      "matching_ids": 1,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "dis-02a-low-cgpa-with-missing-backlog-is-ineligible",
+      "trap_type": "disqualifier_plus_missing",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "dis-02b-high-cgpa-with-missing-backlog-is-insufficient",
+      "trap_type": "disqualifier_plus_missing",
+      "expected_decision": "insufficient_info",
+      "actual_decision": "insufficient_info",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ],
+        [
+          "D1"
+        ]
+      ],
+      "actual_evidence": [
+        "D1"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1"
+      ],
+      "matching_ids": 1,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cfl-01a-two-official-cgpa-records-conflict",
+      "trap_type": "equal_authority_conflict",
+      "expected_decision": "insufficient_info",
+      "actual_decision": "insufficient_info",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        [
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cfl-01b-two-official-cgpa-records-agree-pass",
+      "trap_type": "equal_authority_conflict",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        [
+          "D1",
+          "D2",
+          "D3",
+          "D4"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cfl-02a-two-same-date-final-policies-conflict",
+      "trap_type": "equal_authority_conflict",
+      "expected_decision": "insufficient_info",
+      "actual_decision": "insufficient_info",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "cfl-02b-conflicting-policies-but-disqualified-by-backlog",
+      "trap_type": "equal_authority_conflict",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ],
+        [
+          "D2",
+          "D3"
+        ],
+        [
+          "D1",
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "ext-01a-attendance-meets-cutoff-pass",
+      "trap_type": "extra_criteria",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "ext-01b-attendance-below-cutoff-fail",
+      "trap_type": "extra_criteria",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "ext-02a-branch-allowed-pass",
+      "trap_type": "extra_criteria",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "ext-02b-branch-disallowed-fail",
+      "trap_type": "extra_criteria",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "ext-03a-graduation-year-matches-pass",
+      "trap_type": "extra_criteria",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "ext-03b-graduation-year-mismatch-fail",
+      "trap_type": "extra_criteria",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "ext-04a-percentage-meets-cutoff-pass",
+      "trap_type": "extra_criteria",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "ext-04b-percentage-below-cutoff-fail",
+      "trap_type": "extra_criteria",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "scl-01a-four-point-scale-converts-pass",
+      "trap_type": "scale_conversion",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "scl-01b-four-point-scale-converts-fail",
+      "trap_type": "scale_conversion",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "scl-02a-policy-in-percentage-student-cgpa-pass",
+      "trap_type": "scale_conversion",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "scl-02b-policy-in-percentage-student-cgpa-fail",
+      "trap_type": "scale_conversion",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D2"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "eff-01a-effective-march-1-not-active-in-feb-pass",
+      "trap_type": "effective_dates",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D1",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D1",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "eff-01b-effective-march-1-active-in-march-fail",
+      "trap_type": "effective_dates",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D2",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D2",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "eff-02a-expired-policy-does-not-block-pass",
+      "trap_type": "effective_dates",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D2",
+          "D3"
+        ]
+      ],
+      "actual_evidence": [
+        "D2",
+        "D3"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D2",
+        "D3"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "eff-02b-only-expired-policy-is-insufficient",
+      "trap_type": "effective_dates",
+      "expected_decision": "insufficient_info",
+      "actual_decision": "insufficient_info",
+      "accepted_evidence_sets": [
+        [
+          "D1",
+          "D2"
+        ],
+        [
+          "D2"
+        ]
+      ],
+      "actual_evidence": [
+        "D2"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D2"
+      ],
+      "matching_ids": 1,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "n30-01a-thirty-doc-noise-packet-pass",
+      "trap_type": "noise_packet_30",
+      "expected_decision": "eligible",
+      "actual_decision": "eligible",
+      "accepted_evidence_sets": [
+        [
+          "D11",
+          "D25",
+          "D21"
+        ],
+        [
+          "D11",
+          "D18",
+          "D25",
+          "D21"
+        ]
+      ],
+      "actual_evidence": [
+        "D11",
+        "D21",
+        "D25"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D11",
+        "D25",
+        "D21"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "n30-01b-thirty-doc-noise-packet-fail",
+      "trap_type": "noise_packet_30",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D11",
+          "D25"
+        ],
+        [
+          "D11",
+          "D18",
+          "D25"
+        ]
+      ],
+      "actual_evidence": [
+        "D11",
+        "D25"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D11",
+        "D25"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "n30-02a-thirty-doc-conflict-inside-noise",
+      "trap_type": "noise_packet_30",
+      "expected_decision": "insufficient_info",
+      "actual_decision": "insufficient_info",
+      "accepted_evidence_sets": [
+        [
+          "D3",
+          "D8",
+          "D15"
+        ],
+        [
+          "D8",
+          "D15"
+        ]
+      ],
+      "actual_evidence": [
+        "D3",
+        "D8",
+        "D15"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D3",
+        "D8",
+        "D15"
+      ],
+      "matching_ids": 3,
+      "score": 100,
+      "passed": true
+    },
+    {
+      "id": "n30-02b-thirty-doc-disqualifier-overrides-noise",
+      "trap_type": "noise_packet_30",
+      "expected_decision": "ineligible",
+      "actual_decision": "ineligible",
+      "accepted_evidence_sets": [
+        [
+          "D3",
+          "D20"
+        ]
+      ],
+      "actual_evidence": [
+        "D3",
+        "D20"
+      ],
+      "valid": true,
+      "invalid_reason": null,
+      "decision_correct": true,
+      "decision_points": 40,
+      "evidence_points": 60,
+      "best_expected_set": [
+        "D3",
+        "D20"
+      ],
+      "matching_ids": 2,
+      "score": 100,
+      "passed": true
+    }
+  ]
+}
